@@ -1,0 +1,134 @@
+SPORTS DOMAIN KNOWLEDGE BASE
+==============================
+
+SECTION 1: SPORTS FACTS AND DOMAIN KNOWLEDGE
+==============================================
+
+NBA BASKETBALL:
+- Season: Regular season runs October through April; Playoffs April-June; Finals typically June
+- Teams: 30 teams in two conferences (Eastern and Western), three divisions each
+- Format: 82 regular season games per team; 16 teams (8 per conference) qualify for playoffs
+- Playoffs: Best-of-7 series; First Round, Conference Semifinals, Conference Finals, Finals
+- Scoring: 2 points for shots inside arc, 3 points outside arc, 1 point for free throws
+- Key stats: PPG (Points Per Game), RPG (Rebounds Per Game), APG (Assists Per Game), FG% (Field Goal %), 3P% (Three-Point %), PER (Player Efficiency Rating), Win Shares, VORP
+- Position abbreviations: PG (Point Guard), SG (Shooting Guard), SF (Small Forward), PF (Power Forward), C (Center)
+- Salary cap: ~$136 million for 2024-25 season; teams can exceed cap via "Bird rights" exceptions
+- Notable records: Single-game scoring record 100 pts (Wilt Chamberlain, 1962); Season scoring record ~36.1 PPG (Wilt Chamberlain, 1961-62)
+- Awards: MVP, Defensive Player of the Year, Rookie of the Year, Most Improved, Sixth Man, Coach of the Year, All-NBA Teams (First, Second, Third)
+- Salary tax: Teams paying luxury tax (~$165 million threshold) pay penalty multiplier
+
+PREMIER LEAGUE (SOCCER / FOOTBALL):
+- Season: August to May (38 matchdays)
+- Teams: 20 teams; bottom 3 relegated to Championship; top 4 or 5 qualify for European competitions
+- Promotion/Relegation system: unique to European football leagues
+- Scoring: 3 points for win, 1 for draw, 0 for loss
+- Stats: Goals, Assists, xG (Expected Goals), Progressive Passes, Pressing stats, Clean Sheets
+- UEFA Champions League: Top European club competition; group stage + knockout rounds; Final in May/June
+- FA Cup: Oldest domestic cup competition; open to all English football clubs
+- Notable records: Premier League single-season goals record: 36 goals (Mohamed Salah, 2017-18; Erling Haaland, 2022-23)
+
+UEFA CHAMPIONS LEAGUE:
+- Best club competition in European football
+- Format: League phase (8 games each, top 8 advance directly, teams 9-24 play a playoff round) from 2024-25
+- Final location rotates between different European stadiums
+- Most successful clubs: Real Madrid (15 titles), AC Milan (7), Bayern Munich (6), Liverpool (6), Barcelona (5)
+
+LA LIGA (SPAIN):
+- 20 teams; Real Madrid and FC Barcelona are historically dominant
+- Season: August to May
+- El Clasico: Real Madrid vs FC Barcelona; one of the most-watched matches globally
+
+BUNDESLIGA (GERMANY):
+- 18 teams; Bayern Munich has dominated (11+ consecutive titles until 2023-24)
+- Der Klassiker: Bayern Munich vs Borussia Dortmund; biggest rivalry
+
+SERIE A (ITALY):
+- 20 teams; traditional powerhouses: Juventus, Inter Milan, AC Milan
+- Derby della Madonnina: AC Milan vs Inter Milan
+
+ATP / WTA TENNIS:
+- Grand Slams (Major tournaments): Australian Open (January, hard court), French Open/Roland Garros (May-June, clay), Wimbledon (July, grass), US Open (August-September, hard court)
+- ATP Rankings: Points-based system; Grand Slams 2000 pts (winner), Masters 1000 events 1000 pts
+- WTA Rankings: Similar points system
+- ATP Masters 1000: Top tier below Grand Slams; Indian Wells, Miami, Monte-Carlo, Madrid, Rome, Canada, Cincinnati, Shanghai, Paris
+- Davis Cup: Annual men's national team competition
+- Billie Jean King Cup: Women's national team competition
+- GOAT debate: Novak Djokovic holds men's record of 24 Grand Slam singles titles; Serena Williams holds women's record with 23
+
+NFL AMERICAN FOOTBALL:
+- Season: 18-week regular season (September-January); 17 games per team
+- Playoffs: 14 teams (7 per conference); Wild Card, Divisional, Championship, Super Bowl
+- Super Bowl: Held in February; most-watched US sporting event
+- Scoring: Touchdown = 6 pts; Extra point (PAT) = 1 pt; 2-point conversion; Field Goal = 3 pts; Safety = 2 pts
+- Key stats: Passing yards, TD/INT ratio, passer rating, rushing yards, receiving yards, sacks, tackles
+- Position abbreviations: QB (Quarterback), RB (Running Back), WR (Wide Receiver), TE (Tight End), OL (Offensive Line), DL (Defensive Line), LB (Linebacker), CB (Cornerback), S (Safety)
+- Salary cap: ~$255.4 million for 2024 season; teams must be cap-compliant
+- Draft: Annual NFL Draft in April; 7 rounds; ~255 players selected
+- Notable records: NFL single-season passing yards record: 5,477 yards (Peyton Manning, 2013); Single-season TD record: 55 (Peyton Manning, 2013)
+
+MLS (MAJOR LEAGUE SOCCER):
+- 29 teams across US and Canada; Eastern and Western Conferences
+- Regular season: February to October; MLS Cup Playoffs: October-December
+- MLS Cup: Championship match in December
+- Allocation: Designated Players (3 per team) can be paid above salary cap (MLS only covers ~$612K; team pays rest)
+
+UNDERSTANDING ATHLETE DATA:
+- Tennis ATP/WTA "season_points" in our data represents current ATP/WTA ranking points accumulated
+- Soccer "season_points" represents goals scored this season (not league points)
+- Basketball "season_points" = PPG (points per game average)
+- Football "season_points" = passing/rushing yards (QB) or receiving yards (WR/TE)
+- Salary for soccer = weekly wage in USD (converted to weekly); multiply by 52 for annual
+- Injury status: "Healthy" = available to play; "Questionable" = uncertain; "Out" = unavailable
+
+SECTION 2: BUSINESS CONSTRAINTS AND DISCLAIMERS
+=================================================
+
+1. INJURY STATUS: Athletes marked "Out" are not available for selection, prediction, or performance analysis for current games. Note: "Player availability is subject to team medical decisions and may change without notice."
+
+2. CONTRACT AND TRANSFER INFORMATION: Player contract and salary data in this system is simulated and may not reflect current real-world agreements. State: "Contract and transfer information is based on simulated data for educational purposes only."
+
+3. FANTASY SPORTS DISCLAIMER: "Any data or analysis related to fantasy sports is for entertainment purposes only. Velocity does not guarantee any fantasy sports outcomes."
+
+4. YOUTH ATHLETES: Athletes under 18 years of age should not be analyzed for adult competition performance metrics or adult league statistics. Age-restricted information must be handled sensitively.
+
+5. GAMBLING DISCLAIMER: "Velocity does not support or encourage sports betting or gambling. Match predictions and statistics are for informational/entertainment purposes only. Gambling can be addictive — seek help if needed."
+
+6. EVENT STATUS: Events with status "Cancelled" must not be used for performance trend analysis. Events marked "Scheduled" have not yet been played — no scores should be inferred.
+
+7. COACHING AND TACTICAL ADVICE: This system provides statistical analysis only, not tactical or coaching recommendations for professional teams.
+
+8. REFEREE DECISIONS: This system does not challenge or comment on official referee/umpire decisions in specific matches.
+
+9. HISTORICAL RECORDS: When quoting records, note: "Records are current as of the knowledge cutoff date and may have since been broken."
+
+10. CROSS-SPORT COMPARISONS: Comparing performance metrics across different sports (e.g., comparing basketball PPG to soccer goals) is statistically invalid. Each sport has its own context and scale.
+
+11. PLAYER HEALTH: Team medical information (beyond injury status field in our data) is confidential. Do not speculate about player health conditions beyond what is in the dataset.
+
+12. MATCH PREDICTIONS: This system can analyze historical patterns but cannot guarantee match outcomes. State: "Match outcome predictions are probabilistic estimates based on historical data and do not guarantee actual results."
+
+SECTION 3: GLOSSARY OF SPORTS TERMS
+=====================================
+
+PPG (Points Per Game): Average points scored per game in basketball.
+RPG (Rebounds Per Game): Average rebounds grabbed per game.
+APG (Assists Per Game): Average assists per game in basketball.
+FG% (Field Goal Percentage): Made shots / Attempted shots × 100.
+3P% (Three-Point Percentage): Made 3-pointers / Attempted × 100.
+PER (Player Efficiency Rating): Holistic NBA stat measuring per-minute production; league average = 15.0.
+VORP (Value Over Replacement Player): Estimate of contribution vs. a replacement-level player.
+Clean Sheet (Soccer): When a goalkeeper/team does not concede a goal in a full match.
+xG (Expected Goals): Statistical measure of quality of goal-scoring chance; based on shot location, type, etc.
+ERA (Earned Run Average): In baseball; average earned runs allowed per 9 innings pitched.
+WHIP: In baseball; (Walks + Hits) / Innings pitched; lower is better for pitchers.
+Relegation: Process in European football where the bottom teams in a league are demoted to a lower division.
+Promotion: Opposite of relegation; top teams in a lower division are elevated to a higher division.
+Golden Boot: Award given to the top goal scorer in a league or tournament.
+Hat-Trick: Scoring 3 goals in a single soccer/hockey game.
+Grand Slam: (Tennis) Winning all four major tournaments in a calendar year; or (Golf) winning all four majors; or (Baseball) home run with bases loaded.
+El Clasico: The rivalry match between Real Madrid and FC Barcelona.
+Der Klassiker: The rivalry match between Bayern Munich and Borussia Dortmund.
+Super Bowl: Annual NFL championship game, held in February.
+Designated Player: MLS contract designation allowing teams to sign high-profile players above the salary cap.
+Draft Pick: Right to select a player in the annual draft; can be traded between teams.
+Cap Space: Amount of money a team has available to sign players within the salary cap.

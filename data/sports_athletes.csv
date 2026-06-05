@@ -1,0 +1,71 @@
+athlete_id,name,sport,team,position,age,nationality,season_points,games_played,injury_status,contract_end_year,salary_usd
+3001,LeBron James,Basketball,Los Angeles Lakers,Small Forward,39,USA,25.7,71,Healthy,2025,47607350
+3002,Stephen Curry,Basketball,Golden State Warriors,Point Guard,35,USA,26.4,74,Healthy,2026,51915615
+3003,Kevin Durant,Basketball,Phoenix Suns,Power Forward,35,USA,27.1,75,Healthy,2025,47649433
+3004,Giannis Antetokounmpo,Basketball,Milwaukee Bucks,Power Forward,29,Greece,30.4,73,Healthy,2027,45640084
+3005,Luka Doncic,Basketball,Dallas Mavericks,Point Guard,24,Slovenia,33.9,70,Healthy,2027,43031040
+3006,Joel Embiid,Basketball,Philadelphia 76ers,Center,29,Cameroon,34.7,39,Questionable,2027,46900000
+3007,Jayson Tatum,Basketball,Boston Celtics,Small Forward,25,USA,26.9,74,Healthy,2028,32600060
+3008,Nikola Jokic,Basketball,Denver Nuggets,Center,28,Serbia,26.4,79,Healthy,2028,47607350
+3009,Devin Booker,Basketball,Phoenix Suns,Shooting Guard,27,USA,27.1,68,Healthy,2027,36016200
+3010,Anthony Edwards,Basketball,Minnesota Timberwolves,Shooting Guard,22,USA,25.9,79,Healthy,2030,40000000
+3011,Erling Haaland,Soccer,Manchester City,Striker,23,Norway,36,35,Healthy,2027,375000
+3012,Kylian Mbappe,Soccer,Real Madrid,Forward,25,France,32,34,Healthy,2029,180000
+3013,Lionel Messi,Soccer,Inter Miami CF,Attacking Midfielder,36,Argentina,18,14,Healthy,2025,50000
+3014,Cristiano Ronaldo,Soccer,Al Nassr,Striker,38,Portugal,40,29,Healthy,2025,200000
+3015,Vinicius Jr,Soccer,Real Madrid,Left Winger,23,Brazil,28,36,Healthy,2027,200000
+3016,Jude Bellingham,Soccer,Real Madrid,Central Midfielder,20,England,23,35,Healthy,2029,120000
+3017,Mohamed Salah,Soccer,Liverpool,Right Winger,31,Egypt,18,32,Healthy,2025,175000
+3018,Harry Kane,Soccer,Bayern Munich,Striker,30,England,36,34,Healthy,2027,150000
+3019,Robert Lewandowski,Soccer,FC Barcelona,Striker,35,Poland,22,29,Questionable,2026,100000
+3020,Bukayo Saka,Soccer,Arsenal,Right Winger,22,England,16,38,Healthy,2027,250000
+3021,Novak Djokovic,Tennis,Independent,N/A,36,Serbia,1120,60,Healthy,2026,0
+3022,Carlos Alcaraz,Tennis,Independent,N/A,20,Spain,8705,62,Healthy,2028,0
+3023,Jannik Sinner,Tennis,Independent,N/A,22,Italy,9710,66,Healthy,2028,0
+3024,Daniil Medvedev,Tennis,Independent,N/A,27,Russia,9345,61,Healthy,2027,0
+3025,Alexander Zverev,Tennis,Independent,N/A,26,Germany,6885,58,Healthy,2027,0
+3026,Andrey Rublev,Tennis,Independent,N/A,26,Russia,4900,55,Healthy,2027,0
+3027,Holger Rune,Tennis,Independent,N/A,20,Denmark,3975,52,Healthy,2028,0
+3028,Casper Ruud,Tennis,Independent,N/A,25,Norway,5335,56,Healthy,2027,0
+3029,Patrick Mahomes,Football,Kansas City Chiefs,Quarterback,28,USA,4183,17,Healthy,2031,45000000
+3030,Josh Allen,Football,Buffalo Bills,Quarterback,27,USA,3731,17,Healthy,2028,43000000
+3031,Lamar Jackson,Football,Baltimore Ravens,Quarterback,27,USA,3678,16,Healthy,2030,52000000
+3032,Jalen Hurts,Football,Philadelphia Eagles,Quarterback,25,USA,3858,17,Healthy,2028,51000000
+3033,Justin Jefferson,Football,Minnesota Vikings,Wide Receiver,24,USA,1074,17,Healthy,2031,35000000
+3034,Tyreek Hill,Football,Miami Dolphins,Wide Receiver,30,USA,1799,17,Healthy,2027,30000000
+3035,Travis Kelce,Football,Kansas City Chiefs,Tight End,34,USA,984,17,Healthy,2025,14250000
+3036,Christian McCaffrey,Football,San Francisco 49ers,Running Back,27,USA,1459,16,Healthy,2027,19000000
+3037,Justin Herbert,Football,Los Angeles Chargers,Quarterback,26,USA,3134,17,Healthy,2030,52500000
+3038,Tua Tagovailoa,Football,Miami Dolphins,Quarterback,25,USA,4624,16,Out,2027,53100000
+3039,CJ Stroud,Football,Houston Texans,Quarterback,22,USA,4108,15,Healthy,2028,35000000
+3040,Jayden Reed,Football,Green Bay Packers,Wide Receiver,24,USA,793,17,Healthy,2027,5000000
+3041,Aitana Bonmati,Soccer,FC Barcelona W,Central Midfielder,25,Spain,22,28,Healthy,2026,120000
+3042,Alexia Putellas,Soccer,FC Barcelona W,Attacking Midfielder,30,Spain,18,24,Healthy,2025,150000
+3043,Sam Kerr,Soccer,Chelsea FC W,Striker,29,Australia,20,18,Out,2026,450000
+3044,Ada Hegerberg,Soccer,Olympique Lyonnais W,Striker,28,Norway,24,26,Healthy,2027,200000
+3045,Trinity Rodman,Soccer,Washington Spirit,Winger,21,USA,12,22,Healthy,2028,50000
+3046,Coco Gauff,Tennis,Independent,N/A,20,USA,6810,60,Healthy,2028,0
+3047,Iga Swiatek,Tennis,Independent,N/A,22,Poland,10715,65,Healthy,2028,0
+3048,Aryna Sabalenka,Tennis,Independent,N/A,25,Belarus,8905,63,Healthy,2028,0
+3049,Elena Rybakina,Tennis,Independent,N/A,24,Kazakhstan,5965,58,Healthy,2028,0
+3050,Jessica Pegula,Tennis,Independent,N/A,29,USA,4625,55,Healthy,2027,0
+3051,Markelle Fultz,Basketball,Orlando Magic,Point Guard,25,USA,12.5,58,Healthy,2025,18000000
+3052,Tyrese Haliburton,Basketball,Indiana Pacers,Point Guard,23,USA,20.1,69,Healthy,2028,22460000
+3053,Shai Gilgeous-Alexander,Basketball,Oklahoma City Thunder,Point Guard,25,Canada,30.1,75,Healthy,2026,33393450
+3054,Victor Wembanyama,Basketball,San Antonio Spurs,Center,20,France,21.4,71,Healthy,2031,12150360
+3055,Cade Cunningham,Basketball,Detroit Pistons,Point Guard,22,USA,22.7,62,Healthy,2029,44100000
+3056,Franz Wagner,Basketball,Orlando Magic,Power Forward,22,Germany,19.7,72,Healthy,2030,22000000
+3057,Damian Lillard,Basketball,Milwaukee Bucks,Point Guard,33,USA,24.3,73,Healthy,2025,45640084
+3058,Donovan Mitchell,Basketball,Cleveland Cavaliers,Shooting Guard,27,USA,26.6,55,Questionable,2028,32580720
+3059,Paolo Banchero,Basketball,Orlando Magic,Power Forward,21,USA,22.6,80,Healthy,2031,10156080
+3060,De'Aaron Fox,Basketball,Sacramento Kings,Point Guard,26,USA,26.6,72,Healthy,2026,30351780
+3061,Antoine Griezmann,Soccer,Atletico Madrid,Attacking Midfielder,33,France,16,31,Healthy,2026,300000
+3062,Pedri,Soccer,FC Barcelona,Central Midfielder,21,Spain,8,15,Out,2026,200000
+3063,Rodri,Soccer,Manchester City,Defensive Midfielder,27,Spain,10,36,Healthy,2027,275000
+3064,Phil Foden,Soccer,Manchester City,Attacking Midfielder,24,England,19,35,Healthy,2027,300000
+3065,Declan Rice,Soccer,Arsenal,Central Midfielder,25,England,8,36,Healthy,2028,300000
+3066,Ruben Neves,Soccer,Al Hilal,Central Midfielder,26,Portugal,15,30,Healthy,2027,200000
+3067,Federico Valverde,Soccer,Real Madrid,Central Midfielder,25,Uruguay,12,36,Healthy,2029,175000
+3068,Lautaro Martinez,Soccer,Inter Milan,Striker,26,Argentina,24,34,Healthy,2028,250000
+3069,Romelu Lukaku,Soccer,AS Roma,Striker,31,Belgium,18,32,Healthy,2025,100000
+3070,Rafael Leao,Soccer,AC Milan,Left Winger,24,Portugal,14,32,Healthy,2028,200000

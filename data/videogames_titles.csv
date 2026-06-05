@@ -1,0 +1,61 @@
+game_id,title,genre,platform,release_date,developer,publisher,esrb_rating,metacritic_score,price_usd,multiplayer,dlc_count,avg_playtime_hours
+5001,Elden Ring,RPG,PC,2022-02-25,FromSoftware,Bandai Namco,M,96,59.99,True,2,80
+5002,The Legend of Zelda: Tears of the Kingdom,Action-Adventure,Nintendo Switch,2023-05-12,Nintendo EPD,Nintendo,E10+,96,69.99,False,0,60
+5003,God of War Ragnarok,Action-Adventure,PS5,2022-11-09,Santa Monica Studio,PlayStation Studios,M,94,69.99,False,1,25
+5004,Baldur's Gate 3,RPG,PC,2023-08-03,Larian Studios,Larian Studios,M,97,59.99,True,0,150
+5005,Hogwarts Legacy,Action RPG,PC,2023-02-10,Avalanche Software,WB Games,T,84,59.99,False,0,35
+5006,Marvel's Spider-Man 2,Action-Adventure,PS5,2023-10-20,Insomniac Games,PlayStation Studios,T,90,69.99,False,1,15
+5007,Alan Wake 2,Survival Horror,PC,2023-10-27,Remedy Entertainment,Epic Games,M,89,59.99,False,2,12
+5008,Final Fantasy XVI,Action RPG,PC,2023-06-22,Square Enix,Square Enix,M,87,49.99,False,2,40
+5009,Starfield,Open World RPG,PC,2023-09-06,Bethesda Game Studios,Bethesda Softworks,M,83,69.99,True,2,200
+5010,Diablo IV,Action RPG,PC,2023-06-06,Blizzard Entertainment,Blizzard Entertainment,M,88,69.99,True,2,60
+5011,Resident Evil 4 Remake,Survival Horror,PC,2023-03-24,Capcom,Capcom,M,93,59.99,False,1,12
+5012,Street Fighter 6,Fighting,PC,2023-06-02,Capcom,Capcom,T,92,59.99,True,1,50
+5013,Lies of P,Action RPG,PC,2023-09-19,NEOWIZ,NEOWIZ,M,80,59.99,False,0,35
+5014,Sea of Stars,RPG,PC,2023-08-29,Sabotage Studio,Sabotage Studio,E10+,91,34.99,True,0,30
+5015,Armored Core VI: Fires of Rubicon,Action,PC,2023-08-25,FromSoftware,Bandai Namco,T,87,59.99,True,0,25
+5016,Super Mario Bros Wonder,Platformer,Nintendo Switch,2023-10-20,Nintendo EPD,Nintendo,E,92,59.99,True,0,15
+5017,The Last of Us Part 1,Survival Horror,PC,2023-03-28,Naughty Dog,PlayStation Studios,M,89,49.99,False,0,15
+5018,Cyberpunk 2077: Phantom Liberty,Open World RPG,PC,2023-09-26,CD Projekt Red,CD Projekt,M,90,29.99,False,0,25
+5019,Cities: Skylines II,City Builder,PC,2023-10-24,Colossal Order,Paradox Interactive,E,69,49.99,False,0,200
+5020,Forza Motorsport 2023,Racing,Xbox Series X,2023-10-10,Turn 10 Studios,Xbox Game Studios,E,84,69.99,True,3,50
+5021,Counter-Strike 2,FPS,PC,2023-09-27,Valve,Valve,M,76,0.00,True,0,500
+5022,Apex Legends Season 20,Battle Royale,PC,2024-02-13,Respawn Entertainment,EA,T,80,0.00,True,10,100
+5023,Valorant Act III,FPS,PC,2024-01-09,Riot Games,Riot Games,T,80,0.00,True,10,300
+5024,League of Legends Season 14,MOBA,PC,2024-01-10,Riot Games,Riot Games,T,74,0.00,True,20,500
+5025,Fortnite Chapter 5,Battle Royale,PC,2023-12-03,Epic Games,Epic Games,T,69,0.00,True,30,400
+5026,Minecraft Java Edition 1.21,Sandbox,PC,2024-06-13,Mojang Studios,Microsoft,E10+,93,26.95,True,0,10000
+5027,Palworld,Survival,PC,2024-01-19,Pocketpair,Pocketpair,T,79,26.99,True,2,100
+5028,Helldivers 2,Third-Person Shooter,PC,2024-02-08,Arrowhead Game Studios,PlayStation Studios,T,82,39.99,True,5,50
+5029,Rise of the Ronin,Action RPG,PS5,2024-03-22,Team Ninja,PlayStation Studios,M,78,69.99,True,0,35
+5030,Dragon's Dogma 2,Action RPG,PC,2024-03-22,Capcom,Capcom,M,87,69.99,False,1,40
+5031,Princess Peach: Showtime!,Action,Nintendo Switch,2024-03-22,Good-Feel,Nintendo,E,78,59.99,False,0,10
+5032,Stellar Blade,Action,PS5,2024-04-26,Shift Up,PlayStation Studios,M,80,69.99,False,1,20
+5033,Sand Land,Action RPG,PC,2024-04-25,ILCA,Bandai Namco,T,71,49.99,False,0,20
+5034,Senua's Saga: Hellblade II,Action,Xbox Series X,2024-05-21,Ninja Theory,Xbox Game Studios,M,81,49.99,False,0,8
+5035,Luigi's Mansion 2 HD,Action-Adventure,Nintendo Switch,2024-06-27,Next Level Games,Nintendo,E,73,59.99,False,0,10
+5036,Paper Mario: The Thousand-Year Door,RPG,Nintendo Switch,2024-05-23,Intelligent Systems,Nintendo,E,87,59.99,False,0,25
+5037,Elden Ring: Shadow of the Erdtree,RPG DLC,PC,2024-06-21,FromSoftware,Bandai Namco,M,94,39.99,True,0,30
+5038,Black Myth: Wukong,Action RPG,PC,2024-08-20,Game Science,Game Science,M,82,59.99,False,0,40
+5039,Astro Bot,Platformer,PS5,2024-09-06,Team Asobi,PlayStation Studios,E,94,59.99,False,0,8
+5040,The Legend of Zelda: Echoes of Wisdom,Action-Adventure,Nintendo Switch,2024-09-26,Grezzo,Nintendo,E,89,59.99,False,0,20
+5041,Silent Hill 2 Remake,Survival Horror,PS5,2024-10-08,Bloober Team,Konami,M,87,59.99,False,0,15
+5042,Dragon Ball: Sparking Zero,Fighting,PC,2024-10-11,Spike Chunsoft,Bandai Namco,T,80,69.99,True,1,30
+5043,Call of Duty Black Ops 6,FPS,PC,2024-10-25,Treyarch,Activision Blizzard,M,76,69.99,True,5,150
+5044,Batman: Arkham Shadow,Action-Adventure,Meta Quest 3,2024-10-26,Camouflaj,Oculus,M,78,49.99,False,0,10
+5045,Like a Dragon: Pirate Yakuza in Hawaii,Action RPG,PC,2025-02-21,Ryu Ga Gotoku Studio,SEGA,M,82,59.99,True,0,35
+5046,Monster Hunter Wilds,Action RPG,PC,2025-02-28,Capcom,Capcom,T,90,69.99,True,3,100
+5047,Avowed,RPG,PC,2025-02-18,Obsidian Entertainment,Xbox Game Studios,M,79,69.99,False,0,40
+5048,Kingdom Come: Deliverance II,RPG,PC,2025-02-04,Warhorse Studios,Deep Silver,M,90,49.99,False,1,60
+5049,Split Fiction,Co-op Platformer,PC,2025-03-06,Hazelight Studios,EA,T,93,39.99,True,0,12
+5050,Assassin's Creed Shadows,Action RPG,PC,2025-03-20,Ubisoft Quebec,Ubisoft,M,80,69.99,False,3,50
+5051,Doom: The Dark Ages,FPS,PC,2025-05-15,id Software,Bethesda Softworks,M,0,69.99,False,0,15
+5052,Death Stranding 2: On the Beach,Action,PS5,2025-06-26,Kojima Productions,PlayStation Studios,M,0,69.99,False,0,40
+5053,Ghost of Yotei,Action-Adventure,PS5,2025-10-01,Sucker Punch Productions,PlayStation Studios,M,0,69.99,False,0,35
+5054,Civilization VII,Strategy,PC,2025-02-11,Firaxis Games,2K Games,E10+,72,69.99,True,0,500
+5055,Hollow Knight: Silksong,Metroidvania,PC,2025-04-15,Team Cherry,Team Cherry,E10+,0,29.99,False,0,40
+5056,Grand Theft Auto VI,Open World,PS5,2025-11-15,Rockstar Games,Rockstar Games,M,0,69.99,True,0,100
+5057,Metaphor: ReFantazio,JRPG,PC,2024-10-11,Studio Zero,Atlus,T,94,59.99,False,2,80
+5058,Persona 3 Reload,JRPG,PC,2024-02-02,Atlus,Atlus,M,90,59.99,False,1,60
+5059,Final Fantasy VII Rebirth,JRPG,PS5,2024-02-29,Square Enix,Square Enix,T,92,69.99,False,1,80
+5060,Tekken 8,Fighting,PC,2024-01-26,Bandai Namco Studios,Bandai Namco,T,89,69.99,True,2,200

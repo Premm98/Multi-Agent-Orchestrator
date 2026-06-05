@@ -1,0 +1,51 @@
+portfolio_id,account_id,asset_class,ticker,asset_name,shares,purchase_price_usd,current_price_usd,purchase_date,risk_level,sector
+PORT-001,ACC-101,US Equity,SPY,SPDR S&P 500 ETF,25.0,420.50,510.30,2022-03-15,Medium,Diversified
+PORT-002,ACC-101,US Equity,AAPL,Apple Inc,15.0,145.20,182.50,2021-08-10,Medium,Technology
+PORT-003,ACC-101,Bond,BND,Vanguard Total Bond Market,50.0,82.10,73.80,2022-01-20,Low,Fixed Income
+PORT-004,ACC-101,Cash,VMFXX,Vanguard Federal Money Market,5000.0,1.00,1.00,2023-06-01,Very Low,Cash
+PORT-005,ACC-101,US Equity,MSFT,Microsoft Corp,10.0,260.00,415.20,2021-11-05,Medium,Technology
+PORT-006,ACC-102,US Equity,QQQ,Invesco QQQ Trust,30.0,350.00,440.50,2022-05-20,High,Technology
+PORT-007,ACC-102,International,VXUS,Vanguard Total Intl Stock ETF,100.0,58.20,62.10,2022-02-15,Medium,Diversified
+PORT-008,ACC-102,Bond,AGG,iShares Core US Aggregate Bond,75.0,110.40,95.20,2021-10-10,Low,Fixed Income
+PORT-009,ACC-102,US Equity,GOOGL,Alphabet Inc Class A,5.0,2800.00,175.30,2021-12-08,High,Technology
+PORT-010,ACC-102,REIT,VNQ,Vanguard Real Estate ETF,40.0,105.80,85.40,2022-04-12,Medium,Real Estate
+PORT-011,ACC-103,US Equity,VTI,Vanguard Total Stock Market ETF,60.0,215.30,245.80,2022-01-10,Medium,Diversified
+PORT-012,ACC-103,Small Cap,IWM,iShares Russell 2000 ETF,20.0,210.00,205.30,2022-06-15,High,Diversified
+PORT-013,ACC-103,Bond,TLT,iShares 20+ Year Treasury Bond,30.0,138.00,92.50,2022-08-20,Medium,Fixed Income
+PORT-014,ACC-103,Commodity,GLD,SPDR Gold Shares ETF,15.0,175.20,192.50,2022-03-05,Medium,Commodities
+PORT-015,ACC-103,US Equity,AMZN,Amazon.com Inc,8.0,3200.00,186.20,2021-09-15,High,Technology
+PORT-016,ACC-104,US Equity,VOO,Vanguard S&P 500 ETF,20.0,390.00,480.20,2022-07-08,Medium,Diversified
+PORT-017,ACC-104,Bond,VCSH,Vanguard Short-Term Corp Bond ETF,80.0,80.50,76.30,2022-02-28,Low,Fixed Income
+PORT-018,ACC-104,US Equity,JNJ,Johnson & Johnson,25.0,168.00,155.40,2021-07-20,Low,Healthcare
+PORT-019,ACC-104,REIT,O,Realty Income Corp,60.0,72.00,52.80,2022-09-10,Medium,Real Estate
+PORT-020,ACC-104,Cash,SPAXX,Fidelity Government Money Market,3000.0,1.00,1.00,2023-08-15,Very Low,Cash
+PORT-021,ACC-105,US Equity,SPY,SPDR S&P 500 ETF,40.0,415.00,510.30,2021-05-15,Medium,Diversified
+PORT-022,ACC-105,US Equity,NVDA,NVIDIA Corporation,20.0,220.00,875.40,2021-10-20,Very High,Technology
+PORT-023,ACC-105,Bond,MUB,iShares National Muni Bond ETF,100.0,115.20,105.80,2022-04-05,Low,Fixed Income
+PORT-024,ACC-105,International,EFA,iShares MSCI EAFE ETF,50.0,72.00,78.50,2022-06-20,Medium,International
+PORT-025,ACC-105,US Equity,TSLA,Tesla Inc,10.0,900.00,178.20,2021-11-01,Very High,Consumer Discretionary
+PORT-026,ACC-106,US Equity,VTI,Vanguard Total Stock Market ETF,15.0,220.00,245.80,2023-01-15,Medium,Diversified
+PORT-027,ACC-106,Bond,BND,Vanguard Total Bond Market,30.0,80.00,73.80,2023-02-10,Low,Fixed Income
+PORT-028,ACC-106,US Equity,VIG,Vanguard Dividend Appreciation ETF,20.0,155.00,178.90,2023-03-05,Low,Diversified
+PORT-029,ACC-107,US Equity,SPY,SPDR S&P 500 ETF,60.0,400.00,510.30,2020-06-10,Medium,Diversified
+PORT-030,ACC-107,US Equity,MSFT,Microsoft Corp,30.0,200.00,415.20,2020-08-15,Medium,Technology
+PORT-031,ACC-107,Bond,BND,Vanguard Total Bond Market,150.0,85.00,73.80,2020-04-20,Low,Fixed Income
+PORT-032,ACC-107,US Equity,AAPL,Apple Inc,25.0,120.00,182.50,2020-05-10,Medium,Technology
+PORT-033,ACC-107,REIT,VNQ,Vanguard Real Estate ETF,35.0,95.00,85.40,2021-03-25,Medium,Real Estate
+PORT-034,ACC-108,US Equity,VTI,Vanguard Total Stock Market ETF,10.0,230.00,245.80,2023-05-20,Medium,Diversified
+PORT-035,ACC-108,Bond,BSV,Vanguard Short-Term Bond ETF,30.0,77.00,75.40,2023-06-15,Low,Fixed Income
+PORT-036,ACC-108,Cash,VMRXX,Vanguard Cash Reserves Federal MM,2000.0,1.00,1.00,2023-09-01,Very Low,Cash
+PORT-037,ACC-109,Bond,VCIT,Vanguard Intermediate-Term Corp Bond,100.0,92.00,82.50,2019-03-10,Low,Fixed Income
+PORT-038,ACC-109,US Equity,VYM,Vanguard High Dividend Yield ETF,80.0,95.00,115.60,2019-05-15,Low,Diversified
+PORT-039,ACC-109,Bond,VTIP,Vanguard Short-Term Inflation-Prot,200.0,50.00,47.80,2020-01-20,Low,Fixed Income
+PORT-040,ACC-109,Cash,VMSXX,Vanguard Municipal Money Market,8000.0,1.00,1.00,2023-07-01,Very Low,Cash
+PORT-041,ACC-110,US Equity,VOO,Vanguard S&P 500 ETF,15.0,395.00,480.20,2022-08-10,Medium,Diversified
+PORT-042,ACC-110,Bond,BND,Vanguard Total Bond Market,60.0,83.00,73.80,2022-09-05,Low,Fixed Income
+PORT-043,ACC-110,US Equity,VEA,Vanguard FTSE Developed Markets ETF,45.0,46.50,49.20,2023-01-20,Medium,International
+PORT-044,ACC-110,US Equity,VHT,Vanguard Health Care ETF,12.0,248.00,265.80,2022-11-15,Medium,Healthcare
+PORT-045,ACC-101,US Equity,VNQ,Vanguard Real Estate ETF,20.0,110.00,85.40,2021-06-01,Medium,Real Estate
+PORT-046,ACC-102,US Equity,NVDA,NVIDIA Corporation,8.0,280.00,875.40,2022-01-05,Very High,Technology
+PORT-047,ACC-103,US Equity,META,Meta Platforms Inc,12.0,290.00,480.50,2022-10-15,High,Technology
+PORT-048,ACC-105,Commodity,SLV,iShares Silver Trust,100.0,22.00,24.80,2022-07-15,High,Commodities
+PORT-049,ACC-107,US Equity,GOOG,Alphabet Inc Class C,10.0,2750.00,172.90,2021-08-20,High,Technology
+PORT-050,ACC-109,Bond,TIP,iShares TIPS Bond ETF,50.0,115.00,108.40,2020-03-15,Low,Fixed Income

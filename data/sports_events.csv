@@ -1,0 +1,81 @@
+event_id,event_name,sport,league,date,venue,team_home,team_away,score_home,score_away,attendance,status,season
+4001,NBA Finals Game 1,Basketball,NBA,2024-06-06,TD Garden,Boston Celtics,Dallas Mavericks,107,89,19156,Completed,2023-24
+4002,NBA Finals Game 2,Basketball,NBA,2024-06-09,TD Garden,Boston Celtics,Dallas Mavericks,105,98,19156,Completed,2023-24
+4003,NBA Finals Game 3,Basketball,NBA,2024-06-12,American Airlines Center,Dallas Mavericks,Boston Celtics,99,106,20500,Completed,2023-24
+4004,NBA Finals Game 4,Basketball,NBA,2024-06-14,American Airlines Center,Dallas Mavericks,Boston Celtics,84,107,20500,Completed,2023-24
+4005,NBA Finals Game 5,Basketball,NBA,2024-06-17,TD Garden,Boston Celtics,Dallas Mavericks,106,88,19156,Completed,2023-24
+4006,NBA Playoffs - Conference Finals G1,Basketball,NBA,2024-05-21,Boston Garden,Boston Celtics,Indiana Pacers,114,94,19156,Completed,2023-24
+4007,NBA Playoffs - Conference Finals G2,Basketball,NBA,2024-05-23,Boston Garden,Boston Celtics,Indiana Pacers,105,102,19156,Completed,2023-24
+4008,NBA Playoffs - Conference Finals G3,Basketball,NBA,2024-05-25,Gainbridge Fieldhouse,Indiana Pacers,Boston Celtics,111,114,18165,Completed,2023-24
+4009,NBA Playoffs - Conference Finals G4,Basketball,NBA,2024-05-27,Gainbridge Fieldhouse,Indiana Pacers,Boston Celtics,133,134,18165,Completed,2023-24
+4010,NBA Playoffs - Conference Finals G5,Basketball,NBA,2024-05-29,Boston Garden,Boston Celtics,Indiana Pacers,128,122,19156,Completed,2023-24
+4011,Premier League - Man City vs Arsenal,Soccer,Premier League,2024-03-31,Etihad Stadium,Manchester City,Arsenal,0,0,53486,Completed,2023-24
+4012,Premier League - Liverpool vs Man City,Soccer,Premier League,2024-03-10,Anfield,Liverpool,Manchester City,1,1,53394,Completed,2023-24
+4013,Premier League - Arsenal vs Chelsea,Soccer,Premier League,2024-04-23,Emirates Stadium,Arsenal,Chelsea,5,0,60298,Completed,2023-24
+4014,Premier League - Man United vs Liverpool,Soccer,Premier League,2024-04-07,Old Trafford,Manchester United,Liverpool,2,2,73811,Completed,2023-24
+4015,Premier League - Chelsea vs Tottenham,Soccer,Premier League,2024-05-02,Stamford Bridge,Chelsea,Tottenham Hotspur,2,0,40854,Completed,2023-24
+4016,Premier League - Man City vs Tottenham,Soccer,Premier League,2024-05-14,Etihad Stadium,Manchester City,Tottenham Hotspur,2,0,53486,Completed,2023-24
+4017,Premier League - Arsenal vs Everton,Soccer,Premier League,2024-05-19,Emirates Stadium,Arsenal,Everton,3,1,60298,Completed,2023-24
+4018,Champions League Final,Soccer,UEFA Champions League,2024-06-01,Wembley Stadium,Real Madrid,Borussia Dortmund,2,0,86212,Completed,2023-24
+4019,Champions League Semi G1,Soccer,UEFA Champions League,2024-04-30,Bernabeu,Real Madrid,Bayern Munich,2,2,80000,Completed,2023-24
+4020,Champions League Semi G2,Soccer,UEFA Champions League,2024-05-08,Allianz Arena,Bayern Munich,Real Madrid,1,2,75000,Completed,2023-24
+4021,Wimbledon Men's Final,Tennis,Grand Slam,2024-07-14,All England Club,Carlos Alcaraz,Novak Djokovic,3,1,14979,Completed,2024
+4022,Wimbledon Women's Final,Tennis,Grand Slam,2024-07-13,All England Club,Barbora Krejcikova,Jasmine Paolini,3,2,14979,Completed,2024
+4023,Australian Open Men's Final,Tennis,Grand Slam,2024-01-28,Rod Laver Arena,Jannik Sinner,Daniil Medvedev,3,1,14820,Completed,2024
+4024,French Open Men's Final,Tennis,Grand Slam,2024-06-09,Roland Garros,Carlos Alcaraz,Alexander Zverev,3,2,15226,Completed,2024
+4025,US Open Men's Final,Tennis,Grand Slam,2024-09-08,USTA Billie Jean King,Jannik Sinner,Taylor Fritz,3,0,23771,Completed,2024
+4026,NFL Super Bowl LVIII,Football,NFL,2024-02-11,Allegiant Stadium,San Francisco 49ers,Kansas City Chiefs,19,25,61629,Completed,2023-24
+4027,NFL Playoffs - AFC Championship,Football,NFL,2024-01-28,M&T Bank Stadium,Baltimore Ravens,Kansas City Chiefs,10,17,70604,Completed,2023-24
+4028,NFL Playoffs - NFC Championship,Football,NFL,2024-01-28,Levi's Stadium,San Francisco 49ers,Detroit Lions,34,31,70067,Completed,2023-24
+4029,NFL Week 1 - Chiefs vs Lions,Football,NFL,2024-09-05,Arrowhead Stadium,Kansas City Chiefs,Detroit Lions,22,21,76416,Completed,2024-25
+4030,NFL Week 1 - Texans vs Colts,Football,NFL,2024-09-08,NRG Stadium,Houston Texans,Indianapolis Colts,29,27,71109,Completed,2024-25
+4031,NBA Regular Season - Lakers vs Warriors,Basketball,NBA,2024-01-27,Crypto.com Arena,Los Angeles Lakers,Golden State Warriors,121,128,20288,Completed,2023-24
+4032,NBA Regular Season - Celtics vs Heat,Basketball,NBA,2024-02-14,TD Garden,Boston Celtics,Miami Heat,113,96,19156,Completed,2023-24
+4033,NBA Regular Season - Nuggets vs Thunder,Basketball,NBA,2024-03-20,Ball Arena,Denver Nuggets,Oklahoma City Thunder,109,117,19520,Completed,2023-24
+4034,NBA Regular Season - Suns vs Clippers,Basketball,NBA,2024-02-25,Footprint Center,Phoenix Suns,LA Clippers,132,119,18422,Completed,2023-24
+4035,NBA Regular Season - Bucks vs Knicks,Basketball,NBA,2024-03-05,Fiserv Forum,Milwaukee Bucks,New York Knicks,118,127,17341,Completed,2023-24
+4036,Premier League - Man City vs Chelsea,Soccer,Premier League,2024-01-17,Etihad Stadium,Manchester City,Chelsea,3,1,53486,Completed,2023-24
+4037,Premier League - Liverpool vs Everton,Soccer,Premier League,2024-02-10,Anfield,Liverpool,Everton,2,0,53394,Completed,2023-24
+4038,Premier League - Arsenal vs Liverpool,Soccer,Premier League,2024-02-04,Emirates Stadium,Arsenal,Liverpool,3,1,60298,Completed,2023-24
+4039,La Liga - Real Madrid vs Barcelona,Soccer,La Liga,2024-04-21,Bernabeu,Real Madrid,FC Barcelona,3,2,81044,Completed,2023-24
+4040,La Liga - Barcelona vs Atletico Madrid,Soccer,La Liga,2024-03-17,Spotify Camp Nou,FC Barcelona,Atletico Madrid,3,0,94000,Completed,2023-24
+4041,Bundesliga - Bayern vs Dortmund,Soccer,Bundesliga,2024-03-30,Allianz Arena,Bayern Munich,Borussia Dortmund,2,0,75024,Completed,2023-24
+4042,Serie A - Inter vs AC Milan,Soccer,Serie A,2024-04-22,San Siro,Inter Milan,AC Milan,2,1,75817,Completed,2023-24
+4043,ATP Masters 1000 - Indian Wells,Tennis,ATP Tour,2024-03-17,Indian Wells Tennis Garden,Carlos Alcaraz,Daniil Medvedev,2,1,16100,Completed,2024
+4044,ATP Masters 1000 - Miami,Tennis,ATP Tour,2024-03-31,Hard Rock Stadium,Jannik Sinner,Grigor Dimitrov,2,0,13800,Completed,2024
+4045,ATP Masters 1000 - Cincinnati,Tennis,ATP Tour,2024-08-18,Lindner Family Tennis Center,Carlos Alcaraz,Novak Djokovic,2,0,15000,Completed,2024
+4046,WTA Finals,Tennis,WTA Tour,2024-11-04,King Saud University Tennis Stadium,Iga Swiatek,Coco Gauff,2,0,10000,Completed,2024
+4047,French Open Women's Final,Tennis,Grand Slam,2024-06-08,Roland Garros,Iga Swiatek,Jasmine Paolini,3,0,15226,Completed,2024
+4048,Australian Open Women's Final,Tennis,Grand Slam,2024-01-27,Rod Laver Arena,Aryna Sabalenka,Qinwen Zheng,3,0,14820,Completed,2024
+4049,NFL Week 5 - Eagles vs Buccaneers,Football,NFL,2024-10-14,Lincoln Financial Field,Philadelphia Eagles,Tampa Bay Buccaneers,33,16,67594,Completed,2024-25
+4050,NFL Week 8 - Chiefs vs Buccaneers,Football,NFL,2024-10-27,Arrowhead Stadium,Kansas City Chiefs,Tampa Bay Buccaneers,30,24,76416,Completed,2024-25
+4051,NBA 2024-25 Season - Lakers vs Warriors,Basketball,NBA,2024-12-10,Crypto.com Arena,Los Angeles Lakers,Golden State Warriors,115,118,20288,Completed,2024-25
+4052,NBA 2024-25 Season - Celtics vs Sixers,Basketball,NBA,2024-12-14,TD Garden,Boston Celtics,Philadelphia 76ers,120,112,19156,Completed,2024-25
+4053,Premier League - Man City vs Liverpool,Soccer,Premier League,2025-02-23,Etihad Stadium,Manchester City,Liverpool,2,2,53486,Scheduled,2024-25
+4054,Premier League - Arsenal vs Tottenham,Soccer,Premier League,2025-03-01,Emirates Stadium,Arsenal,Tottenham Hotspur,0,0,60298,Scheduled,2024-25
+4055,ATP Australian Open 2025 - Men's Final,Tennis,Grand Slam,2025-01-26,Rod Laver Arena,Jannik Sinner,Alexander Zverev,3,1,14820,Completed,2025
+4056,WTA Australian Open 2025 - Women's Final,Tennis,Grand Slam,2025-01-25,Rod Laver Arena,Madison Keys,Aryna Sabalenka,3,2,14820,Completed,2025
+4057,NFL Super Bowl LIX,Football,NFL,2025-02-09,Caesars Superdome,Philadelphia Eagles,Kansas City Chiefs,40,22,72000,Completed,2024-25
+4058,NBA All-Star Game,Basketball,NBA,2025-02-16,Chase Center,Team USA East,Team USA West,211,186,18064,Completed,2024-25
+4059,La Liga - Real Madrid vs Barcelona,Soccer,La Liga,2025-03-22,Bernabeu,Real Madrid,FC Barcelona,0,0,81044,Scheduled,2024-25
+4060,Champions League Round of 16,Soccer,UEFA Champions League,2025-02-18,Anfield,Liverpool,PSG,1,0,53394,Completed,2024-25
+4061,ATP Indian Wells 2025,Tennis,ATP Tour,2025-03-16,Indian Wells Tennis Garden,Carlos Alcaraz,Daniil Medvedev,2,0,16100,Scheduled,2025
+4062,NBA Playoffs First Round G1,Basketball,NBA,2025-04-19,TD Garden,Boston Celtics,Miami Heat,115,98,19156,Scheduled,2024-25
+4063,NFL Draft Day 1,Football,NFL,2025-04-24,Lambeau Field,N/A,N/A,0,0,50000,Scheduled,2025
+4064,Bundesliga - Dortmund vs Bayern,Soccer,Bundesliga,2025-04-05,Signal Iduna Park,Borussia Dortmund,Bayern Munich,0,0,81365,Scheduled,2024-25
+4065,Serie A - AC Milan vs Juventus,Soccer,Serie A,2025-02-23,San Siro,AC Milan,Juventus,0,0,75817,Scheduled,2024-25
+4066,Copa del Rey Final,Soccer,Copa del Rey,2025-04-26,La Cartuja,Athletic Club,Real Madrid,0,0,60000,Scheduled,2024-25
+4067,FA Cup Final,Soccer,FA Cup,2025-05-17,Wembley Stadium,Arsenal,Manchester City,0,0,86000,Scheduled,2024-25
+4068,ATP Roland Garros Men's Final,Tennis,Grand Slam,2025-06-08,Roland Garros,TBD,TBD,0,0,15226,Scheduled,2025
+4069,NBA Finals Game 1,Basketball,NBA,2025-06-05,TBD,TBD,TBD,0,0,20000,Scheduled,2024-25
+4070,NFL Season Opener,Football,NFL,2025-09-04,TBD,TBD,TBD,0,0,65000,Scheduled,2025-26
+4071,Ligue 1 - PSG vs Marseille,Soccer,Ligue 1,2024-10-27,Parc des Princes,Paris Saint-Germain,Olympique Marseille,3,0,47929,Completed,2024-25
+4072,Ligue 1 - Monaco vs PSG,Soccer,Ligue 1,2024-11-24,Stade Louis II,AS Monaco,Paris Saint-Germain,1,4,18523,Completed,2024-25
+4073,NBA Regular Season - Thunder vs Celtics,Basketball,NBA,2025-01-25,Paycom Center,Oklahoma City Thunder,Boston Celtics,125,110,18203,Completed,2024-25
+4074,ATP Davis Cup Final,Tennis,Davis Cup,2024-11-24,Palacio de los Deportes,Spain,Netherlands,2,0,18000,Completed,2024
+4075,Premier League - Tottenham vs Man City,Soccer,Premier League,2025-01-26,Tottenham Hotspur Stadium,Tottenham Hotspur,Manchester City,1,0,62850,Completed,2024-25
+4076,MLS Cup Final,Soccer,MLS,2024-12-07,Children's Mercy Park,Los Angeles Galaxy,New York Red Bulls,2,1,17000,Completed,2024
+4077,NBA Regular Season - Nuggets vs Lakers,Basketball,NBA,2025-01-19,Ball Arena,Denver Nuggets,Los Angeles Lakers,120,108,19520,Completed,2024-25
+4078,ATP Australian Open 2025 - Semis,Tennis,Grand Slam,2025-01-24,Rod Laver Arena,Jannik Sinner,Ben Shelton,3,0,14820,Completed,2025
+4079,NFL Playoffs - AFC Divisional,Football,NFL,2025-01-18,Arrowhead Stadium,Kansas City Chiefs,Houston Texans,23,14,76416,Completed,2024-25
+4080,NFL Playoffs - NFC Divisional,Football,NFL,2025-01-19,Lincoln Financial Field,Philadelphia Eagles,Los Angeles Rams,28,22,67594,Completed,2024-25

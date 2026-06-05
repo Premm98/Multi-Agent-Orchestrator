@@ -1,0 +1,81 @@
+record_id,patient_id,condition_name,icd10_code,diagnosis_date,severity,treatment_plan,medication,managing_doctor,monitoring_frequency_weeks
+2001,1002,Hypertension,I10,2019-05-10,Moderate,DASH diet + medication,Lisinopril 10mg,Dr. Patel,4
+2002,1004,Hypertension,I10,2020-03-15,Severe,Low-sodium diet + medication,Amlodipine 5mg,Dr. Chen,2
+2003,1005,Type 2 Diabetes,E11,2018-11-20,Moderate,Low-carb diet + exercise + medication,Metformin 500mg,Dr. Singh,8
+2004,1006,Hypertension,I10,2021-07-08,Moderate,Lifestyle changes + medication,Enalapril 10mg,Dr. Patel,4
+2005,1008,Hypertension,I10,2015-02-14,Severe,Medication + low-activity monitoring,Losartan 50mg,Dr. Nguyen,2
+2006,1009,Type 2 Diabetes,E11,2020-06-22,Severe,Insulin therapy + carb counting,Insulin Glargine,Dr. Rodriguez,4
+2007,1011,Type 2 Diabetes,E11,2019-09-05,Moderate,Metformin + dietary counseling,Metformin 1000mg,Dr. Singh,8
+2008,1013,Hypertension,I10,2017-04-18,Moderate,ACE inhibitor + dietary changes,Ramipril 5mg,Dr. Patel,4
+2009,1014,Obesity,E66,2021-01-30,Moderate,Caloric deficit + behavioral therapy,Orlistat 120mg,Dr. Morris,12
+2010,1016,Hypertension,I10,2018-08-12,Moderate,Beta blocker + lifestyle changes,Metoprolol 50mg,Dr. Chen,4
+2011,1017,Type 2 Diabetes,E11,2020-04-15,Moderate,GLP-1 agonist + exercise program,Semaglutide 0.5mg,Dr. Rodriguez,6
+2012,1019,Hypertension,I10,2013-11-22,Severe,Combination therapy,Amlodipine+Lisinopril,Dr. Nguyen,2
+2013,1020,Type 2 Diabetes,E11,2019-07-30,Moderate,Lifestyle modification + medication,Metformin 1000mg,Dr. Singh,8
+2014,1022,Hypertension,I10,2016-03-05,Moderate,ACE inhibitor + sodium restriction,Lisinopril 20mg,Dr. Patel,4
+2015,1023,Type 2 Diabetes,E11,2021-02-18,Severe,Insulin + continuous glucose monitoring,Insulin Aspart,Dr. Rodriguez,4
+2016,1025,Hypertension,I10,2020-09-14,Mild,Lifestyle changes only,None,Dr. Chen,12
+2017,1026,Obesity,E66,2020-12-05,Severe,Bariatric surgery evaluation,Phentermine 15mg,Dr. Morris,8
+2018,1028,Hypertension,I10,2012-06-20,Severe,Triple antihypertensive therapy,Losartan+HCTZ+Amlodipine,Dr. Nguyen,2
+2019,1029,Type 2 Diabetes,E11,2020-08-25,Severe,Insulin pump therapy,Insulin Lispro,Dr. Rodriguez,4
+2020,1031,Hypertension,I10,2019-01-10,Moderate,ARB + dietary counseling,Valsartan 80mg,Dr. Patel,4
+2021,1032,Type 2 Diabetes,E11,2021-05-22,Moderate,Metformin + exercise,Metformin 500mg,Dr. Singh,8
+2022,1034,Hypertension,I10,2018-10-30,Moderate,ACE inhibitor + diuretic,Lisinopril+Hydrochlorothiazide,Dr. Chen,4
+2023,1035,Obesity,E66,2021-09-15,Severe,Medical weight management program,Bupropion-Naltrexone,Dr. Morris,6
+2024,1037,Hypertension,I10,2014-07-08,Severe,Combination antihypertensives,Amlodipine+Ramipril,Dr. Nguyen,2
+2025,1038,Type 2 Diabetes,E11,2019-03-12,Moderate,SGLT2 inhibitor + metformin,Empagliflozin+Metformin,Dr. Rodriguez,6
+2026,1040,Hypertension,I10,2017-12-20,Moderate,Beta blocker + lifestyle,Atenolol 25mg,Dr. Patel,4
+2027,1041,Type 2 Diabetes,E11,2020-10-18,Mild,Lifestyle modification,Metformin 500mg,Dr. Singh,12
+2028,1043,Hypertension,I10,2018-05-25,Moderate,ARB + calcium channel blocker,Candesartan+Amlodipine,Dr. Chen,4
+2029,1044,Obesity,E66,2020-07-14,Severe,Intensive lifestyle program,Liraglutide 1.2mg,Dr. Morris,4
+2030,1046,Hypertension,I10,2015-09-03,Severe,Triple therapy + monitoring,Olmesartan+HCTZ+Carvedilol,Dr. Nguyen,2
+2031,1047,Type 2 Diabetes,E11,2021-11-05,Severe,Insulin + CGM,Insulin Degludec,Dr. Rodriguez,4
+2032,1049,Hypertension,I10,2011-04-15,Severe,Geriatric hypertension protocol,Amlodipine+Lisinopril,Dr. Nguyen,2
+2033,1050,Type 2 Diabetes,E11,2018-08-08,Moderate,DPP-4 inhibitor + metformin,Sitagliptin+Metformin,Dr. Singh,8
+2034,1052,Hypertension,I10,2016-11-28,Moderate,ACE inhibitor + lifestyle,Perindopril 4mg,Dr. Patel,4
+2035,1053,Type 2 Diabetes,E11,2020-01-20,Severe,Insulin therapy,Insulin Glargine+Metformin,Dr. Rodriguez,4
+2036,1055,Hypertension,I10,2019-06-10,Mild,Low-sodium diet + exercise,None,Dr. Chen,12
+2037,1056,Type 2 Diabetes,E11,2021-04-15,Moderate,Metformin + dietary changes,Metformin 750mg,Dr. Singh,8
+2038,1057,Obesity,E66,2021-07-22,Severe,Behavioral therapy + medication,Orlistat 120mg,Dr. Morris,8
+2039,1059,Hypertension,I10,2014-02-18,Severe,Intensive antihypertensive,Losartan+Carvedilol,Dr. Nguyen,2
+2040,1060,Type 2 Diabetes,E11,2019-10-30,Moderate,GLP-1 + lifestyle changes,Dulaglutide 0.75mg,Dr. Rodriguez,6
+2041,1005,Hyperlipidemia,E78.5,2019-01-05,Moderate,Statin therapy + diet,Atorvastatin 20mg,Dr. Singh,12
+2042,1009,Hyperlipidemia,E78.5,2020-07-15,Moderate,Statin + dietary counseling,Rosuvastatin 10mg,Dr. Rodriguez,12
+2043,1011,Hyperlipidemia,E78.5,2020-01-10,Mild,Diet modification,None,Dr. Singh,24
+2044,1014,Sleep Apnea,G47.33,2022-03-20,Moderate,CPAP therapy,CPAP device,Dr. Morris,12
+2045,1017,Hyperlipidemia,E78.5,2021-01-08,Mild,Diet + exercise,None,Dr. Rodriguez,24
+2046,1020,Coronary Artery Disease,I25.10,2022-05-15,Mild,Aspirin + statin,Aspirin 81mg+Atorvastatin,Dr. Singh,8
+2047,1023,Hyperlipidemia,E78.5,2021-03-12,Moderate,Statin therapy,Atorvastatin 40mg,Dr. Rodriguez,12
+2048,1026,Sleep Apnea,G47.33,2021-08-05,Severe,CPAP + weight management,CPAP device,Dr. Morris,8
+2049,1029,Retinopathy,E11.31,2022-01-20,Mild,Ophthalmology monitoring,None,Dr. Rodriguez,24
+2050,1032,Neuropathy,E11.40,2022-06-10,Mild,B12 supplementation + foot care,Methylcobalamin,Dr. Singh,12
+2051,1035,Hypothyroidism,E03.9,2020-04-18,Mild,Hormone replacement,Levothyroxine 50mcg,Dr. Morris,24
+2052,1038,Hyperlipidemia,E78.5,2020-10-22,Moderate,Statin + lifestyle,Simvastatin 20mg,Dr. Rodriguez,12
+2053,1041,Pre-Diabetes,R73.09,2021-04-20,Mild,Lifestyle modification program,None,Dr. Singh,12
+2054,1044,Type 2 Diabetes,E11,2021-09-10,Moderate,Metformin,Metformin 500mg,Dr. Morris,8
+2055,1047,Retinopathy,E11.31,2022-03-15,Mild,Annual eye exam,None,Dr. Rodriguez,52
+2056,1050,Peripheral Neuropathy,E11.40,2022-08-20,Mild,Pain management + foot care,Gabapentin 300mg,Dr. Singh,12
+2057,1053,Hyperlipidemia,E78.5,2021-06-05,Moderate,Statin therapy,Rosuvastatin 20mg,Dr. Rodriguez,12
+2058,1056,Pre-Diabetes,R73.09,2021-10-15,Mild,Intensive lifestyle program,Metformin 500mg preventive,Dr. Singh,16
+2059,1057,Hypothyroidism,E03.9,2022-01-10,Mild,Levothyroxine,Levothyroxine 75mcg,Dr. Morris,24
+2060,1060,Hyperlipidemia,E78.5,2020-12-05,Moderate,Statin + dietary counseling,Atorvastatin 20mg,Dr. Rodriguez,12
+2061,1003,Asthma,J45.20,2022-05-10,Mild,Rescue inhaler PRN,Albuterol MDI,Dr. Lee,24
+2062,1007,Anxiety,F41.1,2023-01-15,Mild,CBT therapy,None,Dr. Kapoor,8
+2063,1010,Iron Deficiency Anemia,D50.9,2023-09-20,Mild,Iron supplementation,Ferrous Sulfate 325mg,Dr. Lee,12
+2064,1012,Vitamin D Deficiency,E55.9,2023-11-05,Mild,Vitamin D3 supplementation,Vitamin D3 2000IU,Dr. Lee,24
+2065,1015,PCOS,E28.2,2022-08-12,Mild,Hormonal management,Oral contraceptive,Dr. Lee,12
+2066,1018,Seasonal Allergies,J30.1,2023-03-20,Mild,Antihistamine PRN,Cetirizine 10mg,Dr. Lee,52
+2067,1021,IBS,K58.9,2023-06-15,Mild,Dietary management,Probiotics,Dr. Lee,24
+2068,1024,Acne,L70.0,2023-10-08,Mild,Topical treatment,Benzoyl peroxide,Dr. Lee,12
+2069,1027,Migraine,G43.909,2022-11-20,Moderate,Preventive + rescue therapy,Sumatriptan 50mg,Dr. Kapoor,8
+2070,1030,Sports Injury - Knee,M79.89,2023-07-05,Mild,Physical therapy,NSAIDs PRN,Dr. Lee,8
+2071,1033,Eczema,L20.9,2023-02-14,Mild,Topical steroids + moisturizer,Hydrocortisone cream,Dr. Lee,24
+2072,1036,Vitamin B12 Deficiency,E53.8,2023-12-01,Mild,B12 supplementation,Cyanocobalamin 1000mcg,Dr. Lee,24
+2073,1039,Depression,F32.9,2023-04-10,Mild,SSRIs + therapy,Sertraline 50mg,Dr. Kapoor,8
+2074,1042,Acne,L70.0,2023-09-15,Mild,Topical retinoid,Tretinoin 0.025%,Dr. Lee,12
+2075,1045,GERD,K21.0,2022-10-20,Mild,PPI + dietary changes,Omeprazole 20mg,Dr. Lee,12
+2076,1048,Seasonal Allergies,J30.1,2023-04-05,Mild,Antihistamine + nasal spray,Loratadine + Fluticasone,Dr. Lee,52
+2077,1051,Hyperthyroidism,E05.90,2023-01-25,Mild,Antithyroid medication,Methimazole 5mg,Dr. Lee,8
+2078,1054,Vitamin D Deficiency,E55.9,2023-08-10,Mild,Vitamin D supplementation,Vitamin D3 4000IU,Dr. Lee,24
+2079,1058,Iron Deficiency,D50.9,2023-11-20,Mild,Iron supplementation,Ferrous Sulfate 325mg,Dr. Lee,12
+2080,1001,Seasonal Allergies,J30.1,2024-01-08,Mild,Antihistamine PRN,Cetirizine 10mg,Dr. Lee,52

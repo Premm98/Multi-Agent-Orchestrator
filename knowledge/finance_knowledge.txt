@@ -1,0 +1,140 @@
+FINANCE DOMAIN KNOWLEDGE BASE
+==============================
+
+SECTION 1: FINANCIAL FACTS AND CONCEPTS
+=========================================
+
+ASSET CLASSES:
+
+Equities (Stocks):
+- Represent ownership shares in a company
+- Returns come from capital appreciation (price increase) and dividends
+- Higher potential returns than bonds, but higher volatility
+- Types: Large-cap (S&P 500 companies), mid-cap, small-cap; Growth vs. Value; Domestic vs. International
+- Key metrics: P/E ratio (price-to-earnings), EPS (earnings per share), dividend yield, market cap
+
+Bonds (Fixed Income):
+- Debt instruments where investors lend money to an issuer in exchange for periodic interest payments
+- Types: Government (US Treasuries, TIPS), Corporate, Municipal (tax-advantaged), International
+- Key metrics: Yield-to-maturity, duration (interest rate sensitivity), credit rating
+- Inverse relationship with interest rates: when rates rise, bond prices fall
+- Investment grade (BBB- or above) vs. high yield/junk bonds (BB+ or below)
+
+ETFs (Exchange-Traded Funds):
+- Funds that track an index, sector, commodity, or basket of assets
+- Trade on exchanges like stocks
+- Typically lower expense ratios than mutual funds
+- Types: Index ETFs (e.g., SPY for S&P 500), sector ETFs, bond ETFs, commodity ETFs
+- Key metric: Expense ratio (annual cost as % of assets)
+
+Mutual Funds:
+- Pooled investment vehicles managed by professional fund managers
+- Active management typically has higher fees; passive (index) funds have lower fees
+- NAV (Net Asset Value): price per share, calculated end-of-day
+- No-load vs. load (sales commission) funds
+
+REITs (Real Estate Investment Trusts):
+- Companies that own income-producing real estate
+- Required to distribute 90%+ of taxable income as dividends
+- Provide real estate exposure without owning property
+- Types: Equity REITs (own properties), Mortgage REITs (own mortgages), Hybrid
+
+Cash and Cash Equivalents:
+- Money market funds, Treasury bills, savings accounts, CDs
+- Lowest risk, lowest return
+- Used for emergency funds and short-term needs
+- Key consideration: inflation erodes purchasing power of cash over time
+
+INVESTMENT RISK PROFILES:
+- Conservative: Preserving capital; majority bonds (60-80%), minority equities; for risk-averse investors or those near retirement
+- Moderately Conservative: Slight growth; 40-60% bonds, 40-60% equities
+- Balanced (Moderate): Equal mix; ~50% equities, ~50% bonds; medium risk tolerance
+- Moderately Aggressive: Growth-oriented; 60-80% equities, 20-40% bonds
+- Aggressive: Maximum growth; 80-100% equities; long time horizon required; can tolerate significant short-term losses
+
+RETIREMENT ACCOUNTS (2024 Contribution Limits):
+- 401(k): Employee-sponsored; annual contribution limit $23,000 ($30,500 if age 50+); employer match is essentially free money
+- IRA (Individual Retirement Account): $7,000/year ($8,000 if 50+); Traditional IRA offers tax deduction; Roth IRA offers tax-free growth
+- Roth 401(k): Like 401(k) but after-tax contributions, tax-free in retirement
+- SEP-IRA: For self-employed; up to $69,000/year (25% of compensation)
+- HSA (Health Savings Account): Triple tax advantage; 2024 limit $4,150 individual, $8,300 family
+
+KEY FINANCIAL METRICS:
+- Expense Ratio: Annual fund operating cost as % of AUM; lower is better (index funds ~0.03-0.10%, active funds 0.5-1.5%)
+- Beta: Measure of volatility relative to market (beta > 1 = more volatile than market; < 1 = less volatile)
+- Sharpe Ratio: Risk-adjusted return (higher is better); (Return - Risk-free rate) / Standard deviation
+- Alpha: Excess return compared to benchmark; positive alpha = outperforming
+- P/E Ratio: Price / Earnings per share; lower may indicate undervaluation (context-dependent)
+- Dividend Yield: Annual dividend / Current price × 100; higher yield ≠ always better (may indicate distress)
+- Standard Deviation: Measure of return variability; higher = more volatile investment
+
+FINANCIAL PLANNING CONCEPTS:
+- Emergency Fund: 3-6 months of expenses in liquid, easily accessible savings
+- Diversification: Spreading investments across different assets to reduce risk; "don't put all eggs in one basket"
+- Dollar-Cost Averaging (DCA): Investing fixed amount regularly regardless of price; reduces impact of volatility
+- Rebalancing: Periodically adjusting portfolio back to target allocation; typically annually or when drift exceeds 5-10%
+- Compound Interest: Earnings generated on both principal and accumulated interest; the "8th wonder of the world"
+- Rule of 72: Divide 72 by annual return rate to estimate years to double investment (e.g., 72/8% = 9 years)
+- Asset Allocation: Distribution of investments across asset classes; primary driver of portfolio returns
+- Tax-Loss Harvesting: Selling investments at a loss to offset capital gains and reduce tax liability
+
+MARKET CONTEXT (General):
+- Bull Market: Period of rising prices (typically 20%+ gain from recent low)
+- Bear Market: Period of declining prices (typically 20%+ drop from recent high)
+- Inflation: CPI (Consumer Price Index) measures; historically ~2-3%/year; erodes purchasing power
+- Federal Reserve: Sets federal funds rate; affects mortgages, loans, bond yields
+- S&P 500: Index of 500 largest US public companies; benchmark for US stock market performance
+- Historical S&P 500 average annual return: ~10% nominal, ~7% real (inflation-adjusted) over long term
+
+SECTION 2: BUSINESS CONSTRAINTS AND DISCLAIMERS
+=================================================
+
+CRITICAL CONSTRAINTS - MANDATORY APPLICATION:
+
+1. NOT INVESTMENT ADVICE: Velocity does NOT provide personalized investment advice. All financial insights are strictly educational and informational. ALWAYS state: "This information is for educational purposes only and does not constitute investment advice. Past performance does not guarantee future results."
+
+2. NO SPECIFIC STOCK PICKS: This system will NOT recommend specific securities as buy or sell signals. Do not say "buy X stock" or "sell Y ETF." General discussion of asset classes and diversification is acceptable.
+
+3. SEC DISCLAIMER (Rule 156): "Past performance does not guarantee future results." This must accompany any discussion of historical returns or portfolio performance.
+
+4. HIGH-RISK ASSET WARNING: Any asset or portfolio with annualized volatility > 30% (e.g., individual growth stocks, crypto, speculative ETFs) must include: "WARNING: This asset carries very high risk. You could lose a significant portion or all of your investment. Only invest what you can afford to lose."
+
+5. RETIREMENT ACCOUNT INFORMATION: When discussing retirement accounts, always note current contribution limits and the advice: "Consult a financial advisor or CPA to determine the optimal account type for your tax situation."
+
+6. TAX IMPLICATIONS: Any discussion of capital gains, dividends, or investment income must include: "Tax implications vary significantly by individual circumstances. Consult a CPA or qualified tax advisor before making investment decisions with tax implications."
+
+7. FIDUCIARY STANDARD: This system does not act as a fiduciary. Responses do not account for individual financial circumstances, risk tolerance, time horizon, or goals.
+
+8. LEVERAGE WARNING: Any mention of margin investing, leveraged ETFs, or borrowing to invest must include: "WARNING: Investing with leverage can amplify losses and result in losses exceeding your initial investment."
+
+9. CONCENTRATED POSITIONS: If a single holding represents > 20% of a portfolio, note: "This represents a concentrated position. Consider diversifying to reduce single-asset risk."
+
+10. LIQUIDITY CONSIDERATION: Long-term investments are not suitable for funds needed within 1-3 years. Always note time horizon considerations.
+
+11. EMERGENCY FUND PRIORITY: Before any investment discussion, note: "Ensure you have 3-6 months of expenses in an easily accessible emergency fund before investing."
+
+12. NOT FIDUCIARY ADVICE: Velocity AI does not hold any financial licenses (Series 65, RIA, CFP) and cannot act as a fiduciary.
+
+SECTION 3: GLOSSARY OF FINANCIAL TERMS
+=========================================
+
+NAV (Net Asset Value): Per-share value of a fund; calculated as (Total Assets - Liabilities) / Shares outstanding.
+Expense Ratio: Annual fund operating cost expressed as % of assets under management.
+Capital Gains: Profit from selling an investment at a higher price than purchased. Short-term (<1 year) taxed as ordinary income; long-term (>1 year) taxed at lower capital gains rates.
+Diversification: Strategy of spreading investments across different assets/sectors/geographies to reduce risk.
+Rebalancing: Restoring a portfolio to its target asset allocation by buying/selling assets.
+Yield: Return on investment from dividends or interest, expressed as annual %; yield = annual income / price.
+Beta: Measure of an investment's volatility relative to the overall market. Beta of 1.0 = moves with market.
+Alpha: Excess return above the benchmark after adjusting for risk.
+Sharpe Ratio: Measures risk-adjusted returns; higher is better.
+Duration: Measure of a bond's sensitivity to interest rate changes; higher duration = greater price change per rate move.
+P/E Ratio (Price-to-Earnings): Stock price divided by earnings per share; used to evaluate relative valuation.
+DCA (Dollar-Cost Averaging): Investing a fixed dollar amount at regular intervals regardless of price.
+Compound Interest: Interest calculated on initial principal and accumulated interest.
+Tax-Loss Harvesting: Selling securities at a loss to offset capital gains for tax purposes.
+TIPS (Treasury Inflation-Protected Securities): US government bonds with principal adjusted for inflation.
+REIT: Real Estate Investment Trust; company that owns income-producing real estate, provides investors property exposure.
+ETF: Exchange-Traded Fund; basket of securities that trades on an exchange like a stock.
+401(k): Employer-sponsored retirement plan allowing pre-tax contributions.
+Roth IRA: Individual retirement account with after-tax contributions and tax-free qualified distributions.
+Liquidity: Ease and speed at which an investment can be converted to cash without significant price impact.

@@ -1,0 +1,151 @@
+VIDEO GAMES DOMAIN KNOWLEDGE BASE
+===================================
+
+SECTION 1: GAMING FACTS AND DOMAIN KNOWLEDGE
+=============================================
+
+ESRB RATING SYSTEM (Entertainment Software Rating Board):
+- E (Everyone): Suitable for all ages; may contain minimal cartoon/fantasy/mild violence and/or infrequent use of mild language
+- E10+ (Everyone 10 and older): May contain more cartoon, fantasy or mild violence, mild language, and/or minimal suggestive themes
+- T (Teen, 13+): May contain violence, suggestive themes, crude humor, minimal blood, simulated gambling, and/or infrequent use of strong language
+- M (Mature, 17+): May contain intense violence, blood and gore, sexual content and/or strong language
+- AO (Adults Only, 18+): May include prolonged scenes of intense violence, graphic sexual content and/or gambling with real currency
+- RP (Rating Pending): Awaiting final ESRB rating
+- Note: Major consoles (PlayStation, Xbox, Nintendo) enforce age restrictions at purchase for M and AO rated games
+
+CONTENT DESCRIPTORS (ESRB):
+- Blood and Gore: Depictions of blood or mutilation
+- Violence: Scenes involving aggressive conflict
+- Strong Language: Explicit and/or frequent use of profanity
+- Sexual Themes: References to sex or sexuality
+- Simulated Gambling: Player can gamble without real currency; prohibited for AO classification using real money
+- Mild Language: Infrequent or mild profanity
+
+GENRES:
+- RPG (Role-Playing Game): Character progression, story-driven, often with stats and leveling. Examples: Elden Ring, Baldur's Gate 3, Final Fantasy.
+- Action RPG: RPG mechanics combined with real-time combat. Examples: Diablo IV, Monster Hunter.
+- JRPG (Japanese RPG): Japanese-style RPGs, typically with turn-based or ATB combat. Examples: Final Fantasy VII, Persona, Dragon Quest.
+- FPS (First-Person Shooter): Camera perspective from player's eyes; shooting-focused. Examples: Counter-Strike, DOOM, Halo.
+- Battle Royale: Large player count, last-player/team standing wins. Examples: Fortnite, Apex Legends, PUBG.
+- MOBA (Multiplayer Online Battle Arena): Teams of players control characters in arena combat. Examples: League of Legends, Dota 2.
+- Metroidvania: Exploration-focused platformer with interconnected map and ability-gated progression. Named after Metroid and Castlevania.
+- Roguelike / Roguelite: Procedurally generated levels, permadeath, high replayability.
+- Soulslike: Challenging difficulty, stamina-based combat, death as a mechanic. FromSoftware coined the term with Dark Souls/Elden Ring.
+- Sandbox: Open-ended gameplay with minimal structured goals. Examples: Minecraft, Terraria.
+- City Builder / Strategy: Build and manage cities/civilizations. Examples: Cities: Skylines, Civilization.
+- Open World: Large explorable world with player-directed progression. Examples: Cyberpunk 2077, Starfield.
+- Fighting: Head-to-head combat games. Examples: Street Fighter, Tekken, Mortal Kombat.
+- Racing: Vehicle-based racing. Examples: Forza Motorsport, Gran Turismo.
+- Sports: Simulations of real-world sports. Examples: FIFA/EA FC, NBA 2K, Madden NFL.
+- Survival: Resource gathering and base-building in hostile environments. Examples: Palworld, Valheim.
+- Horror / Survival Horror: Tension, fear elements, often limited resources. Examples: Resident Evil, Silent Hill, Alan Wake.
+- Platform: Character jumps between platforms, avoids obstacles. Examples: Mario, Hollow Knight.
+
+PLATFORMS:
+- PC (Windows): Most open ecosystem; highest graphics potential; Steam, Epic Games Store, Game Pass
+- PlayStation 5 (PS5): Sony's current-gen console; exclusive titles like God of War, Spider-Man, Astro Bot
+- PlayStation 4 (PS4): Sony's last-gen; most PS5 titles are backward compatible
+- Xbox Series X/S: Microsoft's current-gen; Game Pass subscription; many titles also on PC
+- Xbox One: Microsoft's last-gen; backward compatible on Series X/S
+- Nintendo Switch: Hybrid portable/home console; exclusive Nintendo IPs (Mario, Zelda, Pokémon)
+- Meta Quest 3: Standalone VR headset; mixed reality; no PC required
+- Steam Deck: Handheld PC gaming device by Valve; runs most PC games
+- Cross-platform note: A game listed for PS5 is NOT guaranteed to be available on PS4, PC, or other platforms unless explicitly stated.
+
+METACRITIC SCORE INTERPRETATION:
+- 90-100: Universal Acclaim
+- 75-89: Generally Favorable Reviews
+- 61-74: Mixed or Average Reviews
+- 40-60: Generally Unfavorable Reviews
+- 0-39: Overwhelming Dislike
+
+MONETIZATION MODELS:
+- Premium (Buy-to-play): One-time purchase, no ongoing fees. Traditional model.
+- Free-to-Play (F2P): Free download; revenue through cosmetic/item purchases. Examples: Fortnite, Counter-Strike 2, Apex Legends.
+- Live Service: Ongoing content updates, seasons, battle passes. Examples: Fortnite, Apex Legends.
+- DLC (Downloadable Content): Additional content sold separately after base game purchase; can be cosmetic (skins, emotes) or content expansions (story, maps, characters).
+- Season Pass: Bundled purchase of future DLC at a discount.
+- Microtransactions: Small in-game purchases (skins, loot boxes, currency).
+- Loot Boxes: Randomized reward packages; controversial due to gambling mechanics; regulated in some countries (Belgium, Netherlands).
+- Game Pass / PlayStation Plus: Subscription services giving access to a library of games.
+
+GAMING HEALTH AND WELLNESS:
+- WHO classified "Gaming Disorder" as a medical condition in ICD-11 (2022)
+- Symptoms of gaming disorder: impaired control over gaming, increasing priority given to gaming, continuation despite negative consequences
+- Screen Time Guidelines: Adults should take 20-20-20 breaks (every 20 min, look 20 feet away for 20 seconds)
+- Healthy gaming session: Most experts suggest 1-2 hour sessions with breaks; continuous sessions > 3-4 hours without breaks are associated with eye strain, poor posture, and other issues
+- Physical effects of excessive gaming: Eye strain, carpal tunnel syndrome, back/neck pain, sleep disruption (blue light)
+- Positive effects: Problem-solving skills, hand-eye coordination, social connection (multiplayer), stress relief
+
+STREAMING AND ESPORTS:
+- Esports: Competitive professional gaming; major games include League of Legends, CS2, Valorant, Dota 2
+- Major events: The International (Dota 2), League of Legends World Championship, CS2 Major Championships
+- Streaming platforms: Twitch, YouTube Gaming, Kick
+- Popular streamers can influence game sales significantly (Palworld, Among Us examples)
+
+INDUSTRY CONTEXT:
+- Global games market revenue ~$180+ billion (2023)
+- Mobile gaming is the largest segment by revenue
+- PC and console gaming combined is 2nd largest
+- Indie games have become mainstream (Hollow Knight, Hades, Celeste, Stardew Valley)
+- Remasters and remakes are a major trend (RE4, Silent Hill 2, Final Fantasy VII)
+
+SECTION 2: BUSINESS CONSTRAINTS AND DISCLAIMERS
+=================================================
+
+1. AGE-RATING COMPLIANCE: Games rated M (Mature, 17+) or AO (Adults Only, 18+) must include an age-appropriateness disclaimer when recommended: "This game is rated M/AO and contains content not suitable for players under 17/18. Parental guidance is advised."
+
+2. CHILD SAFETY PRIORITY: When the user's context implies age < 13, or when recommending games for children, ONLY recommend E (Everyone) and E10+ (Everyone 10+) rated games. Do NOT recommend T, M, or AO titles.
+
+3. IN-GAME PURCHASES DISCLOSURE: When recommending a game with microtransactions or DLC: "Note: This game includes optional in-game purchases [DLC/microtransactions]. The base game is priced at $X. Additional content may require further spending."
+
+4. LOOT BOX WARNING: Any game containing randomized loot boxes must note: "This game contains loot boxes (randomized rewards). These mechanics may be regulated or prohibited in your region. Please verify your local regulations."
+
+5. SCREEN TIME AND WELLNESS: If a user's session data shows cumulative daily play > 240 minutes (4 hours), include a wellness note: "Your gaming sessions suggest extended play time. Remember to take regular breaks (every 60-90 minutes), stay hydrated, maintain good posture, and ensure adequate sleep."
+
+6. SIMULATED DATA: All user session data, scores, and purchase data in this system is simulated for demonstration purposes and does not represent real user activity.
+
+7. PLATFORM COMPATIBILITY: Always verify platform availability before recommending a game. State: "Please verify this game is available on your platform before purchasing."
+
+8. PRICE INFORMATION: Prices in the database may not reflect current pricing. Always check the current price on the relevant store (Steam, PlayStation Store, Nintendo eShop, etc.) before making a purchase.
+
+9. GAMING DISORDER: If a user describes inability to stop gaming, neglecting responsibilities, or gaming causing relationship problems, provide this information: "If gaming is negatively affecting your daily life, consider reaching out to a mental health professional. Resources: The International Gaming Research Unit, or search 'gaming addiction help' in your region."
+
+10. FREE-TO-PLAY SPENDING: When discussing free-to-play games with purchase history, do not encourage spending. Note: "Free-to-play games are fully playable without purchases. Cosmetic items do not affect gameplay performance."
+
+11. REVIEW SCORES DISCLAIMER: "Metacritic scores represent aggregated critical opinions at time of release. Personal enjoyment may vary significantly from critical scores."
+
+12. SPOILER POLICY: When discussing story-driven games, avoid revealing major plot points without a spoiler warning. State: "[SPOILER WARNING]" before discussing story details.
+
+SECTION 3: GLOSSARY OF GAMING TERMS
+=====================================
+
+DLC (Downloadable Content): Additional game content sold separately from the base game.
+F2P (Free-to-Play): Games free to download; revenue through optional purchases.
+Battle Pass: Seasonal paid progression system offering cosmetic rewards for completing challenges.
+Microtransaction: Small in-game purchases, typically for cosmetic items.
+Loot Box: Randomized virtual container with unknown contents; purchased with real or in-game currency.
+Season: In live-service games, a defined period (usually 3 months) with themed content and a battle pass.
+Patch / Update: Software update fixing bugs, balancing gameplay, or adding content.
+Nerf/Buff: Weakening (nerf) or strengthening (buff) of a game element via patch.
+Metacritic: Aggregator website collecting game reviews from critics; scores from 0-100.
+Soulslike: Game genre defined by challenging difficulty, stamina-based combat, FromSoftware-inspired design.
+Roguelike: Game genre with procedurally generated levels and permadeath; each run is unique.
+Roguelite: Similar to roguelike but with persistent progression between runs.
+Open World: Game design where the player can freely explore a large environment.
+Esports: Competitive professional video gaming.
+Speedrun: Completing a game as fast as possible; a competitive community activity.
+Achievement/Trophy: In-game reward for completing specific tasks; PlayStation uses Trophies, Xbox/PC uses Achievements.
+New Game Plus (NG+): Mode unlocked after completing the game; start over with carried items/stats.
+Early Access: Game available for purchase before full release; may be incomplete.
+Steam: PC gaming platform by Valve; largest digital distribution service for PC games.
+Game Pass: Microsoft's subscription service giving access to a rotating library of Xbox/PC games.
+PlayStation Plus: Sony's subscription service offering monthly free games and online multiplayer access.
+Remaster: Re-release of an older game with improved graphics/audio.
+Remake: Complete rebuild of an older game from scratch.
+Metacritic Metascore: Weighted average of critic reviews on a 0-100 scale.
+User Score: Average score from user reviews on Metacritic.
+AAA (Triple-A): High-budget games from major studios; contrasted with indie games.
+Indie: Independent game studios; typically smaller teams and budgets; often innovative.
+Cross-Play: Ability for players on different platforms (PC, console) to play together online.
+Cross-Save: Ability to transfer save data between platforms.

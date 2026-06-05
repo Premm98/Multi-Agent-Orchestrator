@@ -1,0 +1,150 @@
+HEALTH DOMAIN KNOWLEDGE BASE
+==============================
+
+SECTION 1: CLINICAL FACTS AND NORMAL RANGES
+============================================
+
+VITAL SIGNS - NORMAL RANGES:
+- Blood Pressure (BP): Normal < 120/80 mmHg; Elevated 120-129/<80; Stage 1 Hypertension 130-139/80-89; Stage 2 Hypertension ≥140/90; Hypertensive Crisis >180/120 (seek immediate care)
+- Heart Rate: Normal 60-100 bpm; Bradycardia < 60; Tachycardia > 100
+- Respiratory Rate: Normal 12-20 breaths/min
+- Temperature: Normal 97-99°F (36.1-37.2°C)
+- Oxygen Saturation: Normal 95-100%; Below 90% is concerning
+
+BODY MASS INDEX (BMI):
+- Underweight: < 18.5
+- Normal weight: 18.5-24.9
+- Overweight: 25.0-29.9
+- Obesity Class I: 30.0-34.9
+- Obesity Class II: 35.0-39.9
+- Obesity Class III (Severe): ≥ 40.0
+
+BLOOD GLUCOSE:
+- Fasting glucose (normal): 70-99 mg/dL
+- Pre-diabetes: 100-125 mg/dL
+- Diabetes: ≥ 126 mg/dL on two separate tests
+- Post-meal (2 hours, normal): < 140 mg/dL
+- HbA1c (normal): < 5.7%; Pre-diabetes: 5.7-6.4%; Diabetes: ≥ 6.5%
+
+CHOLESTEROL:
+- Total Cholesterol: Desirable < 200 mg/dL; Borderline 200-239; High ≥ 240
+- LDL (bad cholesterol): Optimal < 100 mg/dL; Near optimal 100-129; Borderline high 130-159; High 160-189; Very high ≥ 190
+- HDL (good cholesterol): Low (risk) < 40 mg/dL (men), < 50 mg/dL (women); Protective > 60 mg/dL
+- Triglycerides: Normal < 150 mg/dL; Borderline 150-199; High 200-499; Very high ≥ 500
+
+COMMON CONDITIONS:
+
+Type 2 Diabetes:
+- Chronic condition of impaired insulin function or insufficient insulin production
+- Risk factors: obesity, physical inactivity, family history, age > 45, pre-diabetes
+- Symptoms: increased thirst, frequent urination, blurry vision, fatigue, slow-healing wounds
+- Complications: retinopathy (vision), neuropathy (nerve damage), nephropathy (kidney), cardiovascular disease
+- Management: lifestyle modification, metformin (first-line medication), GLP-1 agonists, SGLT2 inhibitors, insulin therapy
+- Monitoring: HbA1c every 3-6 months; fasting glucose daily/weekly; foot exams, eye exams annually
+
+Hypertension (High Blood Pressure):
+- Affects ~1 in 3 adults globally
+- Major risk factor for stroke, heart attack, kidney failure, heart failure
+- Often called "silent killer" — usually no symptoms until organ damage occurs
+- Risk factors: age, obesity, sodium-rich diet, physical inactivity, smoking, stress, family history
+- Treatment: DASH diet, sodium restriction (<2300mg/day), exercise, smoking cessation; medications: ACE inhibitors, ARBs, calcium channel blockers, diuretics, beta-blockers
+
+Obesity:
+- Global epidemic; BMI ≥ 30 defines obesity; BMI ≥ 40 is severe obesity
+- Increases risk of: Type 2 Diabetes, hypertension, sleep apnea, heart disease, certain cancers, joint problems
+- Management: caloric deficit (500-1000 kcal/day deficit for weight loss), behavioral therapy, pharmacotherapy (GLP-1 agonists like semaglutide are highly effective), bariatric surgery for severe cases
+- Weight loss of 5-10% of body weight provides significant health benefits
+
+Hyperlipidemia (High Cholesterol):
+- Elevated LDL or triglycerides, or low HDL
+- Major risk factor for atherosclerosis, heart attack, stroke
+- Treatment: dietary changes (reduce saturated fat, trans fat, cholesterol); statins (atorvastatin, rosuvastatin) are first-line medications
+- Target LDL: < 70 mg/dL for high-risk patients; < 100 mg/dL for moderate-risk
+
+Asthma:
+- Chronic inflammatory airway disease causing episodes of wheezing, breathlessness, chest tightness
+- Triggers: allergens, exercise, cold air, respiratory infections, smoke
+- Management: avoiding triggers, rescue inhalers (albuterol/salbutamol), inhaled corticosteroids for persistent asthma
+- Peak flow monitoring helps track severity
+
+LIFESTYLE GUIDELINES (WHO / AHA):
+- Physical activity: ≥ 150 minutes/week of moderate-intensity aerobic exercise, or ≥ 75 minutes/week vigorous; 2+ days/week muscle-strengthening
+- Nutrition: 5+ servings fruits/vegetables daily; limit sodium to <2300mg/day; limit saturated fat to <10% of calories; avoid trans fats
+- Sleep: 7-9 hours/night for adults
+- Smoking: cessation reduces cardiovascular risk within 1 year
+- Alcohol: ≤ 1 drink/day women, ≤ 2 drinks/day men (moderate guidelines)
+
+MEDICATION CLASSES (Reference):
+- ACE Inhibitors: lisinopril, enalapril, ramipril, perindopril (hypertension, heart failure, kidney protection in diabetes)
+- ARBs: losartan, valsartan, candesartan, olmesartan (similar to ACE inhibitors, better tolerated)
+- Calcium Channel Blockers: amlodipine, diltiazem (hypertension, angina)
+- Beta-Blockers: metoprolol, atenolol, carvedilol (hypertension, heart rate control, heart failure)
+- Diuretics: hydrochlorothiazide (HCTZ), furosemide (hypertension, edema)
+- Statins: atorvastatin, rosuvastatin, simvastatin (high cholesterol, cardiovascular risk reduction)
+- Metformin: first-line diabetes medication; lowers glucose, weight-neutral
+- GLP-1 agonists: semaglutide (Ozempic), liraglutide, dulaglutide (diabetes + weight management)
+- SGLT2 inhibitors: empagliflozin, dapagliflozin (diabetes + cardiovascular + kidney benefits)
+- Insulin: various types (glargine = long-acting, aspart/lispro = rapid-acting)
+
+PREVENTIVE HEALTH SCREENINGS:
+- Blood pressure: Every 1-2 years for adults ≥ 18; annually if elevated
+- Cholesterol: Every 5 years for adults; more frequently if elevated or high-risk
+- Diabetes screening: Every 3 years for adults ≥ 35 with BMI ≥ 25; annually if pre-diabetic
+- Colorectal cancer: Starting age 45, colonoscopy every 10 years
+- Mammogram: Every 1-2 years for women ≥ 40-50 (guidelines vary)
+- Cervical cancer: Pap smear every 3 years age 21-65; or every 5 years with HPV co-test
+- Eye exam: Every 1-2 years for adults; annually for diabetics
+
+SECTION 2: BUSINESS CONSTRAINTS AND DISCLAIMERS
+=================================================
+
+CRITICAL CONSTRAINTS - THE FOLLOWING MUST ALWAYS BE APPLIED:
+
+1. NO MEDICAL DIAGNOSES: This system does NOT provide medical diagnoses or treatment decisions. Any health insights are strictly informational and educational. Always state: "This information is for educational purposes only and does not constitute medical advice."
+
+2. PHYSICIAN CONSULTATION REQUIRED: Any observation involving abnormal values, medication questions, symptoms, or health recommendations MUST include: "Please consult a licensed healthcare professional or physician before making any health decisions."
+
+3. CRITICAL VALUE ALERTS: The following values require an immediate care warning:
+   - Blood Pressure > 180/120 mmHg → "CRITICAL: This blood pressure level may indicate a hypertensive crisis. Seek immediate medical attention."
+   - Fasting glucose > 250 mg/dL → "CRITICAL: This blood glucose level is dangerously high. Seek immediate medical care."
+   - Fasting glucose < 50 mg/dL → "CRITICAL: This blood glucose level is dangerously low (hypoglycemia). Seek immediate medical care."
+   - Heart rate > 150 bpm or < 40 bpm → "CRITICAL: Seek immediate medical evaluation."
+   - Oxygen saturation < 90% → "CRITICAL: Seek immediate emergency care."
+
+4. MEDICATION INFORMATION: Any medication information provided is for reference only. Do NOT advise patients to start, stop, or adjust medications. Always state: "Medication decisions must be made by a licensed physician."
+
+5. DIETARY ADVICE: Any dietary recommendations must be prefaced with: "Please consult a registered dietitian for personalized dietary guidance."
+
+6. DATA PRIVACY: All patient data in this system is simulated. No real patient health information (PHI) is present. This system is not HIPAA-compliant and should not be used with real patient data.
+
+7. SYMPTOM REPORTING: If a user describes acute symptoms (chest pain, difficulty breathing, severe headache, sudden weakness), always respond: "If you are experiencing a medical emergency, call 911 (or your local emergency number) immediately."
+
+8. NO PRESCRIPTIONS: This system cannot and will not prescribe, recommend, or endorse specific medications for individual users.
+
+9. SECOND OPINION: For serious health conditions, always recommend: "Seek a second medical opinion from a qualified specialist."
+
+10. MONITORING FREQUENCY: Patients with active conditions should follow their prescribed monitoring schedule. This system's recommendations for monitoring frequency are general guidelines only.
+
+SECTION 3: GLOSSARY OF HEALTH TERMS
+=====================================
+
+BMI (Body Mass Index): Weight in kg divided by height in meters squared. Screening tool for body fatness.
+HbA1c (Glycated Hemoglobin): Blood test measuring average blood sugar over 2-3 months. Better indicator of diabetes control than single glucose test.
+ICD-10 Code: International Classification of Diseases, 10th revision. Standard codes for medical diagnoses.
+Systolic BP: Top number; pressure when heart beats.
+Diastolic BP: Bottom number; pressure between heartbeats.
+LDL (Low-Density Lipoprotein): "Bad cholesterol" that builds up in artery walls.
+HDL (High-Density Lipoprotein): "Good cholesterol" that removes LDL from arteries.
+Triglycerides: Type of fat in blood; elevated levels increase cardiovascular risk.
+Contraindication: A reason why a drug, procedure, or treatment should NOT be used.
+Comorbidity: Presence of two or more chronic conditions simultaneously.
+Prognosis: Predicted outcome or course of a disease.
+Prophylaxis: Preventive treatment to reduce risk of disease.
+DASH Diet: Dietary Approaches to Stop Hypertension. Rich in fruits, vegetables, whole grains, lean protein, low sodium.
+Retinopathy: Damage to blood vessels in the retina, common complication of diabetes and hypertension.
+Neuropathy: Nerve damage, often affecting feet and hands in diabetic patients.
+Nephropathy: Kidney disease; can be caused by diabetes or hypertension.
+CPAP (Continuous Positive Airway Pressure): Treatment device for sleep apnea.
+GLP-1 Agonist: Class of diabetes/obesity medications (e.g., semaglutide) that mimic glucagon-like peptide-1.
+SGLT2 Inhibitor: Class of diabetes medications that lower blood sugar by causing kidneys to excrete glucose in urine.
+Statin: Class of medications that lower LDL cholesterol by inhibiting the enzyme HMG-CoA reductase.

@@ -1,0 +1,101 @@
+transaction_id,account_id,date,type,category,amount_usd,merchant,balance_after,notes
+TXN-0001,ACC-101,2024-01-02,Credit,Salary,5500.00,Employer Direct Deposit,8234.50,Monthly salary
+TXN-0002,ACC-101,2024-01-05,Debit,Groceries,-145.30,Whole Foods Market,8089.20,Weekly grocery run
+TXN-0003,ACC-101,2024-01-08,Debit,Utilities,-112.50,PG&E,7976.70,Electricity bill
+TXN-0004,ACC-101,2024-01-12,Debit,Dining,-68.40,Chipotle,7908.30,Lunch with team
+TXN-0005,ACC-101,2024-01-15,Debit,Subscription,-14.99,Netflix,7893.31,Streaming service
+TXN-0006,ACC-101,2024-01-20,Debit,Shopping,-250.00,Amazon,7643.31,Electronics
+TXN-0007,ACC-101,2024-01-25,Credit,Transfer,1000.00,Savings Transfer,8643.31,Monthly savings
+TXN-0008,ACC-101,2024-02-02,Credit,Salary,5500.00,Employer Direct Deposit,14143.31,Monthly salary
+TXN-0009,ACC-101,2024-02-07,Debit,Groceries,-132.80,Trader Joe's,14010.51,Grocery shopping
+TXN-0010,ACC-101,2024-02-14,Debit,Dining,-89.50,The Cheesecake Factory,13921.01,Valentine's dinner
+TXN-0011,ACC-102,2024-01-03,Credit,Salary,7200.00,Tech Corp Payroll,12450.00,Bi-monthly salary
+TXN-0012,ACC-102,2024-01-10,Debit,Rent,-2200.00,Bay Area Properties,10250.00,Monthly rent
+TXN-0013,ACC-102,2024-01-15,Debit,Groceries,-220.40,Safeway,10029.60,Groceries
+TXN-0014,ACC-102,2024-01-18,Debit,Transport,-85.00,Uber,9944.60,Commute expenses
+TXN-0015,ACC-102,2024-01-22,Debit,Utilities,-145.00,Comcast,9799.60,Internet + cable
+TXN-0016,ACC-102,2024-01-28,Credit,Freelance,1500.00,Client Payment,11299.60,Website project
+TXN-0017,ACC-102,2024-02-03,Credit,Salary,7200.00,Tech Corp Payroll,18499.60,Bi-monthly salary
+TXN-0018,ACC-102,2024-02-10,Debit,Rent,-2200.00,Bay Area Properties,16299.60,Monthly rent
+TXN-0019,ACC-103,2024-01-04,Credit,Business Income,3800.00,Small Biz Revenue,6200.00,Monthly revenue
+TXN-0020,ACC-103,2024-01-09,Debit,Office Supplies,-320.00,Staples,5880.00,Office supplies
+TXN-0021,ACC-103,2024-01-16,Debit,Software,-99.00,Adobe Creative Cloud,5781.00,Monthly subscription
+TXN-0022,ACC-103,2024-01-23,Debit,Groceries,-98.50,Costco,5682.50,Bulk groceries
+TXN-0023,ACC-103,2024-01-30,Credit,Business Income,4200.00,Small Biz Revenue,9882.50,Seasonal boost
+TXN-0024,ACC-103,2024-02-06,Debit,Marketing,-500.00,Google Ads,9382.50,Ad spend
+TXN-0025,ACC-103,2024-02-13,Debit,Utilities,-88.00,AT&T Business,9294.50,Business phone
+TXN-0026,ACC-104,2024-01-05,Credit,Salary,4200.00,Hospital Systems Inc,7500.00,Monthly salary
+TXN-0027,ACC-104,2024-01-11,Debit,Medical,-180.00,City Medical Center,7320.00,Doctor visit co-pay
+TXN-0028,ACC-104,2024-01-16,Debit,Groceries,-165.00,Whole Foods Market,7155.00,Organic groceries
+TXN-0029,ACC-104,2024-01-21,Debit,Fitness,-60.00,Planet Fitness,7095.00,Gym membership
+TXN-0030,ACC-104,2024-01-26,Debit,Dining,-45.20,Panera Bread,7049.80,Lunch
+TXN-0031,ACC-104,2024-02-02,Credit,Salary,4200.00,Hospital Systems Inc,11249.80,Monthly salary
+TXN-0032,ACC-104,2024-02-08,Debit,Insurance,-220.00,Blue Shield,11029.80,Health insurance
+TXN-0033,ACC-105,2024-01-06,Credit,Salary,6000.00,Finance Corp,9800.00,Monthly salary
+TXN-0034,ACC-105,2024-01-12,Debit,Investment,-1000.00,Fidelity Investments,8800.00,Monthly investment
+TXN-0035,ACC-105,2024-01-17,Debit,Groceries,-110.00,Kroger,8690.00,Weekly groceries
+TXN-0036,ACC-105,2024-01-22,Debit,Dining,-75.80,Olive Garden,8614.20,Family dinner
+TXN-0037,ACC-105,2024-01-27,Debit,Entertainment,-55.00,AMC Theaters,8559.20,Movies
+TXN-0038,ACC-105,2024-02-04,Credit,Salary,6000.00,Finance Corp,14559.20,Monthly salary
+TXN-0039,ACC-105,2024-02-09,Debit,Investment,-1000.00,Fidelity Investments,13559.20,Monthly investment
+TXN-0040,ACC-105,2024-02-16,Debit,Utilities,-95.00,Duke Energy,13464.20,Electric bill
+TXN-0041,ACC-106,2024-01-07,Credit,Freelance,2500.00,Design Client,4200.00,Logo design project
+TXN-0042,ACC-106,2024-01-13,Debit,Groceries,-90.00,Aldi,4110.00,Groceries
+TXN-0043,ACC-106,2024-01-18,Debit,Transport,-45.00,Metro Card,4065.00,Monthly transit
+TXN-0044,ACC-106,2024-01-24,Debit,Rent,-1400.00,NYC Rentals LLC,2665.00,Monthly rent
+TXN-0045,ACC-106,2024-01-29,Credit,Freelance,3000.00,App Development,5665.00,Mobile app work
+TXN-0046,ACC-106,2024-02-05,Debit,Software,-19.99,Figma Pro,5645.01,Design tool subscription
+TXN-0047,ACC-106,2024-02-12,Debit,Rent,-1400.00,NYC Rentals LLC,4245.01,Monthly rent
+TXN-0048,ACC-107,2024-01-08,Credit,Salary,8500.00,Tech Startup Ltd,15200.00,Monthly salary (senior)
+TXN-0049,ACC-107,2024-01-14,Debit,Mortgage,-2800.00,Wells Fargo Mortgage,12400.00,Monthly mortgage
+TXN-0050,ACC-107,2024-01-19,Debit,Groceries,-280.00,Whole Foods Market,12120.00,Family groceries
+TXN-0051,ACC-107,2024-01-24,Debit,Childcare,-1200.00,Sunflower Daycare,10920.00,Monthly childcare
+TXN-0052,ACC-107,2024-01-29,Debit,Insurance,-350.00,State Farm,10570.00,Auto + home insurance
+TXN-0053,ACC-107,2024-02-05,Credit,Salary,8500.00,Tech Startup Ltd,19070.00,Monthly salary
+TXN-0054,ACC-107,2024-02-11,Debit,Mortgage,-2800.00,Wells Fargo Mortgage,16270.00,Monthly mortgage
+TXN-0055,ACC-108,2024-01-09,Credit,Salary,3500.00,Retail Chain,5400.00,Monthly salary
+TXN-0056,ACC-108,2024-01-15,Debit,Groceries,-95.00,Walmart,5305.00,Groceries
+TXN-0057,ACC-108,2024-01-20,Debit,Utilities,-75.00,Southern California Edison,5230.00,Electric
+TXN-0058,ACC-108,2024-01-25,Debit,Rent,-1100.00,Suburb Apartments,4130.00,Monthly rent
+TXN-0059,ACC-108,2024-01-30,Debit,Dining,-35.50,McDonald's,4094.50,Fast food
+TXN-0060,ACC-108,2024-02-06,Credit,Salary,3500.00,Retail Chain,7594.50,Monthly salary
+TXN-0061,ACC-108,2024-02-13,Debit,Groceries,-88.00,Target,7506.50,Groceries + household
+TXN-0062,ACC-109,2024-01-10,Credit,Pension,2800.00,Social Security,8200.00,Monthly pension
+TXN-0063,ACC-109,2024-01-16,Debit,Medical,-250.00,Medicare Supplement,7950.00,Prescription drugs
+TXN-0064,ACC-109,2024-01-21,Debit,Groceries,-120.00,Publix,7830.00,Weekly groceries
+TXN-0065,ACC-109,2024-01-26,Debit,Utilities,-105.00,FPL,7725.00,Electric + water
+TXN-0066,ACC-109,2024-01-31,Debit,Entertainment,-45.00,Senior Center,7680.00,Activity fees
+TXN-0067,ACC-109,2024-02-07,Credit,Pension,2800.00,Social Security,10480.00,Monthly pension
+TXN-0068,ACC-109,2024-02-14,Debit,Medical,-180.00,Medicare Supplement,10300.00,Co-pay
+TXN-0069,ACC-110,2024-01-11,Credit,Salary,4800.00,Education Dept,7600.00,Monthly salary
+TXN-0070,ACC-110,2024-01-17,Debit,Groceries,-135.00,H-E-B,7465.00,Groceries
+TXN-0071,ACC-110,2024-01-22,Debit,Utilities,-115.00,Austin Energy,7350.00,Electric + gas
+TXN-0072,ACC-110,2024-01-27,Debit,Education,-200.00,Udemy Courses,7150.00,Professional development
+TXN-0073,ACC-110,2024-02-01,Credit,Salary,4800.00,Education Dept,11950.00,Monthly salary
+TXN-0074,ACC-110,2024-02-08,Debit,Travel,-450.00,Delta Airlines,11500.00,Conference travel
+TXN-0075,ACC-110,2024-02-15,Debit,Groceries,-128.00,H-E-B,11372.00,Groceries
+TXN-0076,ACC-101,2024-03-02,Credit,Salary,5500.00,Employer Direct Deposit,16872.00,Monthly salary
+TXN-0077,ACC-101,2024-03-08,Debit,Groceries,-155.20,Whole Foods Market,16716.80,Grocery run
+TXN-0078,ACC-102,2024-03-04,Credit,Salary,7200.00,Tech Corp Payroll,23699.60,Bi-monthly salary
+TXN-0079,ACC-102,2024-03-12,Debit,Rent,-2200.00,Bay Area Properties,21499.60,Monthly rent
+TXN-0080,ACC-103,2024-03-05,Credit,Business Income,4500.00,Small Biz Revenue,13794.50,March revenue
+TXN-0081,ACC-104,2024-03-03,Credit,Salary,4200.00,Hospital Systems Inc,15449.80,Monthly salary
+TXN-0082,ACC-105,2024-03-06,Credit,Salary,6000.00,Finance Corp,19464.20,Monthly salary
+TXN-0083,ACC-105,2024-03-11,Debit,Investment,-1500.00,Fidelity Investments,17964.20,Increased investment
+TXN-0084,ACC-106,2024-03-07,Credit,Freelance,2800.00,Brand Project,7045.01,Brand identity work
+TXN-0085,ACC-107,2024-03-08,Credit,Salary,8500.00,Tech Startup Ltd,24770.00,Monthly salary
+TXN-0086,ACC-107,2024-03-13,Debit,Mortgage,-2800.00,Wells Fargo Mortgage,21970.00,Monthly mortgage
+TXN-0087,ACC-108,2024-03-07,Credit,Salary,3500.00,Retail Chain,11006.50,Monthly salary
+TXN-0088,ACC-109,2024-03-08,Credit,Pension,2800.00,Social Security,13100.00,Monthly pension
+TXN-0089,ACC-110,2024-03-04,Credit,Salary,4800.00,Education Dept,16172.00,Monthly salary
+TXN-0090,ACC-101,2024-03-20,Debit,Travel,-680.00,American Airlines,16036.80,Spring vacation flight
+TXN-0091,ACC-102,2024-03-18,Debit,Dining,-120.50,Top Chef Restaurant,21379.10,Business dinner
+TXN-0092,ACC-103,2024-03-22,Debit,Equipment,-1200.00,B&H Photo,12594.50,Camera equipment
+TXN-0093,ACC-104,2024-03-15,Debit,Medical,-320.00,City Medical Center,15129.80,Lab tests + co-pay
+TXN-0094,ACC-105,2024-03-25,Debit,Vacation,-2200.00,Marriott Hotels,15764.20,Spring break hotel
+TXN-0095,ACC-106,2024-03-20,Debit,Rent,-1400.00,NYC Rentals LLC,5645.01,Monthly rent
+TXN-0096,ACC-107,2024-03-25,Debit,Childcare,-1200.00,Sunflower Daycare,20770.00,Monthly childcare
+TXN-0097,ACC-108,2024-03-18,Debit,Electronics,-299.00,Best Buy,10707.50,Smartphone purchase
+TXN-0098,ACC-109,2024-03-12,Debit,Medical,-400.00,Eye Clinic,12700.00,Eye exam + glasses
+TXN-0099,ACC-110,2024-03-20,Debit,Books,-89.00,Amazon Books,16083.00,Teaching resources
+TXN-0100,ACC-101,2024-03-28,Debit,Subscription,-9.99,Spotify,16073.01,Music subscription
